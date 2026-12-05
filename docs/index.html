@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard de ventas</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2440;--mu:#667085}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1424;--card:#1a2240;--tx:#eef1ff;--mu:#9aa5c4}}
+body{margin:0 auto;padding:16px;max-width:1000px;font:15px system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+h1{font-size:1.3rem;margin:0 0 4px}.sub{color:var(--mu);margin:0 0 16px;font-size:.85rem}
+.kpis,.grid{display:grid;gap:12px}.kpis{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:12px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.wide{grid-column:1/-1}
+.card{background:var(--card);border-radius:12px;padding:14px}.card h2{font-size:.95rem;margin:0 0 8px}
+.kpi b{display:block;font-size:1.35rem}.kpi span{color:var(--mu);font-size:.8rem}
+</style></head><body>
+<h1>Dashboard de ventas 2025</h1>
+<p class="sub" id="sub"></p>
+<div class="kpis" id="kpis"></div>
+<div class="grid">
+  <div class="card wide"><h2>Ingresos por mes</h2><canvas id="mes" height="110"></canvas></div>
+  <div class="card"><h2>Ingresos por categoría</h2><canvas id="cat"></canvas></div>
+  <div class="card"><h2>Top 5 productos</h2><canvas id="top"></canvas></div>
+  <div class="card wide"><h2>Participación por región</h2><canvas id="reg" height="90"></canvas></div>
+</div>
+<script src="vendor/chart.umd.js"></script>
+<script src="data.js"></script>
+<script>
+const D = window.DATA, $ = id => document.getElementById(id);
+const money = n => '$' + Math.round(n).toLocaleString('es-AR');
+const COL = ['#4f7cff','#19c3a6','#ffb020','#ff6b6b','#9b6bff','#5ac8fa'];
+Chart.defaults.color = getComputedStyle(document.documentElement).getPropertyValue('--mu');
+const k = D.kpis[0];
+$('sub').textContent = `Datos de ejemplo · SQL + JavaScript · actualizado ${D.generado}`;
+$('kpis').innerHTML = [
+  [money(k.ingresos),'Ingresos'], [k.ventas.toLocaleString('es-AR'),'Ventas válidas'],
+  [money(k.ticket_promedio),'Ticket promedio'], [k.filas_descartadas,'Filas descartadas (calidad)']
+].map(([v,l]) => `<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+const mk = (id, type, labels, data, opt = {}) => new Chart($(id), {type,
+  data:{labels, datasets:[{data, backgroundColor:type==='line'?COL[0]:COL, borderColor:COL[0], tension:.3}]},
+  options:{plugins:{legend:{display:type==='doughnut'}}, ...opt}});
+mk('mes','line',D.ingresos_por_mes.map(r=>r.mes),D.ingresos_por_mes.map(r=>r.ingresos));
+mk('cat','doughnut',D.por_categoria.map(r=>r.categoria),D.por_categoria.map(r=>r.ingresos));
+mk('top','bar',D.top_productos.map(r=>r.producto),D.top_productos.map(r=>r.ingresos),{indexAxis:'y',scales:{y:{ticks:{autoSkip:false}}}});
+mk('reg','bar',D.por_region.map(r=>`${r.region} (${r.porcentaje}%)`),D.por_region.map(r=>r.ingresos),{indexAxis:'y',scales:{y:{ticks:{autoSkip:false}}}});
+</script></body></html>

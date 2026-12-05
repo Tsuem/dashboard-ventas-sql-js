@@ -1,0 +1,1501 @@
+fecha,producto,categoria,region,cantidad,precio_unitario
+2025-11-24,Cuaderno,Papelería,Córdoba,3,1200
+2025-02-22,Mouse,Tecnología,Córdoba,5,9800
+2025-04-22,Lapicera,Papelería,Córdoba,5,600
+2025-10-07,Termo,Accesorios,Buenos Aires,4,14200
+2025-01-04,Lapicera,Papelería,Mendoza,3,600
+2025-06-22,Cuaderno,Papelería,Córdoba,4,1200
+2025-11-06,Mochila,Accesorios,Córdoba,4,18500
+2025-07-13,Cuaderno,Papelería,Santa Fe,5,1200
+2025-04-09,Mouse,Tecnología,Córdoba,1,9800
+2025-02-10,Lapicera,Papelería,Córdoba,4,600
+2025-07-06,Lapicera,Papelería,Santa Fe,3,600
+2025-12-16,Mouse,Tecnología,Córdoba,5,9800
+2025-05-06,Lapicera,Papelería,Mendoza,4,600
+2025-12-19,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-04-28,Cuaderno,Papelería,Santa Fe,4,1200
+2025-10-18,Mouse,Tecnología,Santa Fe,2,9800
+2025-11-26,Termo,Accesorios,Buenos Aires,3,14200
+2025-10-03,Mochila,Accesorios,Mendoza,5,18500
+2025-03-12,Auriculares,Tecnología,Mendoza,1,25000
+2025-03-20,Mouse,Tecnología,Buenos Aires,4,9800
+2025-11-02,Termo,Accesorios,Santa Fe,-1,14200
+2025-02-28,Mouse,Tecnología,Santa Fe,3,9800
+2025-08-21,Cuaderno,Papelería,Santa Fe,5,1200
+2025-02-24,Mouse,Tecnología,Santa Fe,5,9800
+2025-03-24,Auriculares,Tecnología,Córdoba,-1,25000
+2025-07-05,Mochila,Accesorios,Buenos Aires,1,18500
+2025-02-10,Cuaderno,Papelería,Mendoza,1,1200
+2025-03-06,Lapicera,Papelería,Mendoza,5,600
+2025-11-07,Termo,Accesorios,Buenos Aires,5,14200
+2025-06-09,Termo,Accesorios,Santa Fe,4,14200
+2025-05-07,Lapicera,Papelería,,3,600
+2025-10-29,Lapicera,Papelería,Córdoba,1,600
+2025-02-04,Cuaderno,Papelería,Santa Fe,1,1200
+2025-09-06,Lapicera,Papelería,Buenos Aires,5,600
+2025-08-31,Termo,Accesorios,Buenos Aires,1,14200
+2025-08-05,Termo,Accesorios,Mendoza,1,14200
+2025-02-20,Cuaderno,Papelería,Mendoza,3,1200
+2025-04-09,Lapicera,Papelería,Mendoza,2,600
+2025-05-08,Cuaderno,Papelería,Mendoza,5,1200
+2025-10-04,Cuaderno,Papelería,Córdoba,2,1200
+2025-04-20,Termo,Accesorios,Córdoba,2,14200
+2025-05-16,Termo,Accesorios,Santa Fe,4,14200
+2025-10-12,Mouse,Tecnología,Mendoza,2,9800
+2025-01-30,Auriculares,Tecnología,Córdoba,3,25000
+2025-09-15,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-04-06,Cuaderno,Papelería,Córdoba,2,1200
+2025-10-19,Lapicera,Papelería,Córdoba,5,600
+2025-10-17,Auriculares,Tecnología,Santa Fe,3,25000
+2025-05-03,Mochila,Accesorios,Mendoza,2,18500
+2025-06-11,Cuaderno,Papelería,Córdoba,4,1200
+2025-02-21,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-02-05,Lapicera,Papelería,Santa Fe,3,600
+2025-12-27,Mochila,Accesorios,Córdoba,5,18500
+2025-03-10,Mochila,Accesorios,Córdoba,1,18500
+2025-05-25,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-05-16,Auriculares,Tecnología,Mendoza,3,25000
+2025-02-17,Mouse,Tecnología,Mendoza,3,9800
+2025-03-08,Mouse,Tecnología,Santa Fe,2,9800
+2025-08-07,Auriculares,Tecnología,Córdoba,1,25000
+2025-03-18,Auriculares,Tecnología,Córdoba,3,25000
+2025-03-07,Cuaderno,Papelería,Santa Fe,3,1200
+2025-01-21,Mochila,Accesorios,Buenos Aires,2,18500
+2025-10-14,Termo,Accesorios,Buenos Aires,2,14200
+2025-04-01,Termo,Accesorios,Córdoba,2,14200
+2025-07-30,Mouse,Tecnología,Buenos Aires,3,9800
+2025-07-15,Cuaderno,Papelería,Mendoza,2,1200
+2025-06-29,Mochila,Accesorios,,2,18500
+2025-06-18,Mochila,Accesorios,Córdoba,3,18500
+2025-12-14,Auriculares,Tecnología,Santa Fe,1,25000
+2025-04-02,Auriculares,Tecnología,Santa Fe,1,25000
+2025-06-10,Termo,Accesorios,Córdoba,4,14200
+2025-01-23,Mouse,Tecnología,Mendoza,1,9800
+2025-12-18,Mouse,Tecnología,Buenos Aires,3,9800
+2025-06-19,Auriculares,Tecnología,Santa Fe,1,25000
+2025-06-08,Mouse,Tecnología,Mendoza,3,9800
+2025-03-07,Lapicera,Papelería,Mendoza,4,600
+2025-11-12,Auriculares,Tecnología,Santa Fe,-1,25000
+2025-05-27,Lapicera,Papelería,Mendoza,5,600
+2025-08-15,Termo,Accesorios,Buenos Aires,5,14200
+2025-03-28,Mouse,Tecnología,Córdoba,3,9800
+2025-06-21,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-01-13,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-08-22,Termo,Accesorios,Buenos Aires,4,14200
+2025-12-02,Mouse,Tecnología,Córdoba,1,9800
+2025-12-23,Auriculares,Tecnología,Mendoza,1,25000
+2025-03-04,Termo,Accesorios,Buenos Aires,4,14200
+2025-11-01,Mochila,Accesorios,Mendoza,5,18500
+2025-08-07,Auriculares,Tecnología,Mendoza,2,25000
+2025-05-13,Lapicera,Papelería,Santa Fe,5,600
+2025-08-14,Cuaderno,Papelería,Santa Fe,2,1200
+2025-10-04,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-12-28,Lapicera,Papelería,Córdoba,4,600
+2025-08-01,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-12-23,Cuaderno,Papelería,,4,1200
+2025-07-19,Termo,Accesorios,Buenos Aires,4,14200
+2025-01-15,Termo,Accesorios,Santa Fe,4,14200
+2025-03-07,Auriculares,Tecnología,Córdoba,4,25000
+2025-02-12,Mouse,Tecnología,Mendoza,2,9800
+2025-05-14,Termo,Accesorios,Santa Fe,2,14200
+2025-07-14,Mochila,Accesorios,Mendoza,3,18500
+2025-10-04,Cuaderno,Papelería,Santa Fe,2,1200
+2025-11-30,Cuaderno,Papelería,Córdoba,2,1200
+2025-03-20,Lapicera,Papelería,Buenos Aires,4,600
+2025-04-22,Termo,Accesorios,Santa Fe,3,14200
+2025-02-28,Lapicera,Papelería,Santa Fe,1,600
+2025-10-22,Mouse,Tecnología,Mendoza,4,9800
+2025-10-31,Mouse,Tecnología,Buenos Aires,1,9800
+2025-12-17,Auriculares,Tecnología,Córdoba,5,25000
+2025-08-08,Mouse,Tecnología,Santa Fe,1,9800
+2025-08-04,Termo,Accesorios,Córdoba,4,14200
+2025-08-24,Mouse,Tecnología,Buenos Aires,4,9800
+2025-11-30,Mochila,Accesorios,Mendoza,4,18500
+2025-05-18,Mochila,Accesorios,Buenos Aires,1,18500
+2025-08-26,Auriculares,Tecnología,,3,25000
+2025-04-04,Termo,Accesorios,Buenos Aires,3,14200
+2025-11-02,Mouse,Tecnología,,5,9800
+2025-02-13,Lapicera,Papelería,Mendoza,4,600
+2025-09-01,Mouse,Tecnología,Mendoza,4,9800
+2025-04-24,Termo,Accesorios,Buenos Aires,3,14200
+2025-10-11,Auriculares,Tecnología,Santa Fe,4,25000
+2025-06-30,Mouse,Tecnología,Mendoza,3,9800
+2025-04-09,Mochila,Accesorios,Córdoba,5,18500
+2025-04-09,Lapicera,Papelería,Mendoza,3,600
+2025-09-26,Auriculares,Tecnología,Santa Fe,1,25000
+2025-07-04,Lapicera,Papelería,Santa Fe,1,600
+2025-01-24,Cuaderno,Papelería,Santa Fe,2,1200
+2025-02-22,Cuaderno,Papelería,Santa Fe,4,1200
+2025-01-27,Mochila,Accesorios,Mendoza,1,18500
+2025-02-07,Auriculares,Tecnología,Córdoba,2,25000
+2025-06-05,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-11-02,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-06-02,Auriculares,Tecnología,Mendoza,3,25000
+2025-02-20,Lapicera,Papelería,Buenos Aires,3,600
+2025-03-30,Auriculares,Tecnología,,2,25000
+2025-11-01,Termo,Accesorios,Santa Fe,1,14200
+2025-12-26,Termo,Accesorios,Córdoba,2,14200
+2025-11-17,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-03-18,Mochila,Accesorios,Buenos Aires,1,18500
+2025-11-01,Mouse,Tecnología,Santa Fe,4,9800
+2025-12-25,Termo,Accesorios,Santa Fe,5,14200
+2025-11-03,Cuaderno,Papelería,Mendoza,3,1200
+2025-04-28,Mouse,Tecnología,Córdoba,3,9800
+2025-03-31,Termo,Accesorios,Mendoza,3,14200
+2025-11-22,Termo,Accesorios,Córdoba,4,14200
+2025-12-10,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-12-06,Termo,Accesorios,Córdoba,4,14200
+2025-03-01,Termo,Accesorios,Córdoba,5,14200
+2025-09-23,Mochila,Accesorios,Mendoza,4,18500
+2025-10-09,Lapicera,Papelería,Santa Fe,4,600
+2025-01-15,Mouse,Tecnología,Buenos Aires,-1,9800
+2025-07-28,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-03-20,Termo,Accesorios,Santa Fe,5,14200
+2025-09-05,Termo,Accesorios,Buenos Aires,4,14200
+2025-11-03,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-08-01,Mochila,Accesorios,Santa Fe,1,18500
+2025-10-28,Auriculares,Tecnología,Mendoza,2,25000
+2025-06-20,Auriculares,Tecnología,Mendoza,4,25000
+2025-12-24,Lapicera,Papelería,Mendoza,2,600
+2025-06-12,Mouse,Tecnología,Mendoza,4,9800
+2025-11-30,Lapicera,Papelería,Mendoza,1,600
+2025-06-19,Cuaderno,Papelería,Mendoza,1,1200
+2025-03-15,Termo,Accesorios,Buenos Aires,1,14200
+2025-06-23,Auriculares,Tecnología,Mendoza,1,25000
+2025-10-01,Termo,Accesorios,Santa Fe,4,14200
+2025-02-05,Lapicera,Papelería,Santa Fe,2,600
+2025-02-20,Mouse,Tecnología,Córdoba,4,9800
+2025-01-15,Cuaderno,Papelería,Santa Fe,1,1200
+2025-03-16,Lapicera,Papelería,Mendoza,5,600
+2025-03-31,Cuaderno,Papelería,Mendoza,5,1200
+2025-10-26,Lapicera,Papelería,Buenos Aires,4,600
+2025-12-08,Cuaderno,Papelería,Mendoza,3,1200
+2025-08-15,Mochila,Accesorios,Santa Fe,4,18500
+2025-06-04,Lapicera,Papelería,Mendoza,4,600
+2025-07-03,Auriculares,Tecnología,,3,25000
+2025-07-22,Mochila,Accesorios,Córdoba,5,18500
+2025-01-26,Auriculares,Tecnología,Mendoza,3,25000
+2025-06-30,Lapicera,Papelería,Buenos Aires,5,600
+2025-12-04,Mouse,Tecnología,Buenos Aires,1,9800
+2025-06-08,Termo,Accesorios,Córdoba,5,14200
+2025-06-01,Mochila,Accesorios,Mendoza,2,18500
+2025-07-07,Auriculares,Tecnología,Santa Fe,2,25000
+2025-09-04,Mochila,Accesorios,Santa Fe,1,18500
+2025-04-26,Mouse,Tecnología,Mendoza,5,9800
+2025-01-08,Mochila,Accesorios,Córdoba,4,18500
+2025-05-15,Auriculares,Tecnología,Mendoza,3,25000
+2025-01-13,Auriculares,Tecnología,Santa Fe,5,25000
+2025-08-26,Mouse,Tecnología,Santa Fe,4,9800
+2025-01-20,Mochila,Accesorios,Mendoza,1,18500
+2025-03-11,Termo,Accesorios,Mendoza,3,14200
+2025-10-04,Termo,Accesorios,Buenos Aires,4,14200
+2025-11-12,Termo,Accesorios,Santa Fe,1,14200
+2025-08-16,Lapicera,Papelería,Santa Fe,1,600
+2025-11-27,Mochila,Accesorios,Córdoba,4,18500
+2025-08-21,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-06-20,Lapicera,Papelería,Buenos Aires,5,600
+2025-10-11,Lapicera,Papelería,Buenos Aires,2,600
+2025-11-02,Cuaderno,Papelería,Santa Fe,2,1200
+2025-03-31,Cuaderno,Papelería,,2,1200
+2025-05-02,Auriculares,Tecnología,Santa Fe,1,25000
+2025-08-04,Auriculares,Tecnología,Córdoba,1,25000
+2025-09-20,Auriculares,Tecnología,Córdoba,4,25000
+2025-01-23,Mouse,Tecnología,Santa Fe,4,9800
+2025-09-03,Termo,Accesorios,Mendoza,1,14200
+2025-02-07,Cuaderno,Papelería,Santa Fe,5,1200
+2025-11-16,Mouse,Tecnología,Santa Fe,4,9800
+2025-08-21,Auriculares,Tecnología,Mendoza,1,25000
+2025-12-02,Mouse,Tecnología,Buenos Aires,4,9800
+2025-06-23,Termo,Accesorios,Mendoza,4,14200
+2025-06-10,Mouse,Tecnología,Santa Fe,3,9800
+2025-08-31,Cuaderno,Papelería,Córdoba,1,1200
+2025-07-10,Lapicera,Papelería,Córdoba,5,600
+2025-12-10,Cuaderno,Papelería,Mendoza,3,1200
+2025-08-05,Mouse,Tecnología,Córdoba,3,9800
+2025-10-23,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-02-25,Mochila,Accesorios,Santa Fe,1,18500
+2025-08-08,Auriculares,Tecnología,Córdoba,5,25000
+2025-05-17,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-06-23,Mochila,Accesorios,Córdoba,2,18500
+2025-07-25,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-07-12,Termo,Accesorios,Mendoza,3,14200
+2025-06-16,Auriculares,Tecnología,Córdoba,1,25000
+2025-01-26,Mouse,Tecnología,Córdoba,3,9800
+2025-11-07,Termo,Accesorios,Mendoza,3,14200
+2025-06-26,Termo,Accesorios,Córdoba,3,14200
+2025-09-27,Mouse,Tecnología,Santa Fe,1,9800
+2025-01-29,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-05-11,Mochila,Accesorios,,1,18500
+2025-03-31,Lapicera,Papelería,Mendoza,5,600
+2025-12-09,Mochila,Accesorios,Córdoba,4,18500
+2025-01-10,Termo,Accesorios,Córdoba,3,14200
+2025-12-30,Mouse,Tecnología,Mendoza,3,9800
+2025-06-16,Lapicera,Papelería,Mendoza,3,600
+2025-05-05,Termo,Accesorios,Mendoza,5,14200
+2025-06-23,Lapicera,Papelería,Santa Fe,2,600
+2025-09-29,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-11-27,Lapicera,Papelería,Buenos Aires,1,600
+2025-11-05,Lapicera,Papelería,Córdoba,2,600
+2025-08-26,Auriculares,Tecnología,Mendoza,5,25000
+2025-06-15,Mouse,Tecnología,Santa Fe,2,9800
+2025-11-20,Mochila,Accesorios,Santa Fe,5,18500
+2025-06-08,Termo,Accesorios,Mendoza,1,14200
+2025-02-09,Mouse,Tecnología,Córdoba,5,9800
+2025-10-25,Auriculares,Tecnología,Córdoba,4,25000
+2025-04-07,Mochila,Accesorios,Mendoza,5,18500
+2025-02-22,Mochila,Accesorios,Córdoba,5,18500
+2025-12-29,Termo,Accesorios,Mendoza,5,14200
+2025-07-10,Mochila,Accesorios,Mendoza,4,18500
+2025-01-27,Mouse,Tecnología,Santa Fe,1,9800
+2025-07-17,Mochila,Accesorios,Santa Fe,5,18500
+2025-10-26,Mouse,Tecnología,Buenos Aires,3,9800
+2025-12-06,Termo,Accesorios,Buenos Aires,5,14200
+2025-10-14,Termo,Accesorios,Santa Fe,2,14200
+2025-12-17,Auriculares,Tecnología,Córdoba,-1,25000
+2025-06-08,Lapicera,Papelería,Buenos Aires,3,600
+2025-04-26,Lapicera,Papelería,Buenos Aires,1,600
+2025-09-17,Auriculares,Tecnología,Córdoba,3,25000
+2025-11-02,Termo,Accesorios,Buenos Aires,2,14200
+2025-11-16,Lapicera,Papelería,Mendoza,1,600
+2025-05-02,Termo,Accesorios,Santa Fe,4,14200
+2025-08-29,Lapicera,Papelería,Santa Fe,5,600
+2025-05-25,Termo,Accesorios,Mendoza,2,14200
+2025-03-12,Mochila,Accesorios,Córdoba,4,18500
+2025-02-22,Mouse,Tecnología,Córdoba,3,9800
+2025-08-19,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-08-19,Mochila,Accesorios,Córdoba,4,18500
+2025-05-01,Termo,Accesorios,Córdoba,3,14200
+2025-02-20,Mouse,Tecnología,Santa Fe,2,9800
+2025-08-30,Mouse,Tecnología,Buenos Aires,-1,9800
+2025-02-10,Cuaderno,Papelería,Santa Fe,2,1200
+2025-11-08,Auriculares,Tecnología,Mendoza,1,25000
+2025-03-04,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-02-02,Cuaderno,Papelería,Mendoza,5,1200
+2025-10-22,Lapicera,Papelería,Buenos Aires,3,600
+2025-05-04,Auriculares,Tecnología,Mendoza,2,25000
+2025-07-04,Cuaderno,Papelería,Córdoba,4,1200
+2025-07-18,Mochila,Accesorios,Santa Fe,1,18500
+2025-05-04,Mouse,Tecnología,Córdoba,5,9800
+2025-01-23,Mochila,Accesorios,Santa Fe,2,18500
+2025-12-23,Termo,Accesorios,Buenos Aires,2,14200
+2025-08-23,Cuaderno,Papelería,Santa Fe,2,1200
+2025-01-22,Mochila,Accesorios,Santa Fe,5,18500
+2025-08-31,Mochila,Accesorios,Córdoba,2,18500
+2025-01-25,Mouse,Tecnología,Santa Fe,3,9800
+2025-07-24,Mouse,Tecnología,Mendoza,4,9800
+2025-12-21,Termo,Accesorios,Santa Fe,5,14200
+2025-08-06,Cuaderno,Papelería,Mendoza,5,1200
+2025-05-31,Mochila,Accesorios,Córdoba,1,18500
+2025-08-17,Auriculares,Tecnología,Mendoza,2,25000
+2025-01-22,Mouse,Tecnología,Santa Fe,5,9800
+2025-01-30,Cuaderno,Papelería,Mendoza,3,1200
+2025-03-23,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-03-06,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-01-17,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-02-09,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-05-23,Lapicera,Papelería,Córdoba,1,600
+2025-07-18,Auriculares,Tecnología,Córdoba,3,25000
+2025-04-20,Auriculares,Tecnología,Santa Fe,4,25000
+2025-02-07,Termo,Accesorios,Buenos Aires,4,14200
+2025-06-13,Mouse,Tecnología,Santa Fe,1,9800
+2025-06-03,Lapicera,Papelería,Buenos Aires,3,600
+2025-04-13,Lapicera,Papelería,,4,600
+2025-07-08,Termo,Accesorios,Buenos Aires,5,14200
+2025-07-23,Mouse,Tecnología,Mendoza,5,9800
+2025-10-22,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-12-15,Auriculares,Tecnología,Santa Fe,2,25000
+2025-11-24,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-01-29,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-12-30,Lapicera,Papelería,Santa Fe,5,600
+2025-05-09,Lapicera,Papelería,Santa Fe,2,600
+2025-02-17,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-12-04,Auriculares,Tecnología,Santa Fe,5,25000
+2025-02-11,Cuaderno,Papelería,Santa Fe,2,1200
+2025-11-24,Cuaderno,Papelería,Mendoza,5,1200
+2025-09-05,Lapicera,Papelería,Mendoza,3,600
+2025-03-22,Termo,Accesorios,Mendoza,4,14200
+2025-03-15,Mochila,Accesorios,Santa Fe,3,18500
+2025-07-09,Auriculares,Tecnología,Córdoba,3,25000
+2025-08-19,Lapicera,Papelería,Buenos Aires,1,600
+2025-11-12,Termo,Accesorios,Buenos Aires,2,14200
+2025-06-10,Lapicera,Papelería,Buenos Aires,4,600
+2025-06-07,Termo,Accesorios,Córdoba,1,14200
+2025-05-04,Lapicera,Papelería,Santa Fe,1,600
+2025-12-01,Mouse,Tecnología,Mendoza,3,9800
+2025-08-09,Lapicera,Papelería,Santa Fe,3,600
+2025-07-25,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-09-16,Termo,Accesorios,Santa Fe,5,14200
+2025-02-19,Termo,Accesorios,Santa Fe,3,14200
+2025-03-15,Lapicera,Papelería,Mendoza,5,600
+2025-06-20,Termo,Accesorios,Mendoza,2,14200
+2025-06-17,Auriculares,Tecnología,Santa Fe,2,25000
+2025-06-03,Auriculares,Tecnología,Santa Fe,5,25000
+2025-12-29,Auriculares,Tecnología,Santa Fe,4,25000
+2025-12-11,Cuaderno,Papelería,Mendoza,5,1200
+2025-12-19,Mouse,Tecnología,Córdoba,5,9800
+2025-10-24,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-11-19,Mouse,Tecnología,Mendoza,2,9800
+2025-10-21,Mouse,Tecnología,,2,9800
+2025-03-19,Termo,Accesorios,Buenos Aires,4,14200
+2025-08-30,Mouse,Tecnología,Córdoba,2,9800
+2025-12-06,Termo,Accesorios,Mendoza,3,14200
+2025-09-30,Mochila,Accesorios,Santa Fe,3,18500
+2025-05-07,Mochila,Accesorios,Santa Fe,2,18500
+2025-05-28,Mouse,Tecnología,Buenos Aires,4,9800
+2025-05-21,Mochila,Accesorios,Córdoba,5,18500
+2025-07-22,Mochila,Accesorios,Buenos Aires,3,18500
+2025-02-10,Mochila,Accesorios,Mendoza,3,18500
+2025-10-03,Mochila,Accesorios,Santa Fe,2,18500
+2025-05-03,Lapicera,Papelería,Córdoba,5,600
+2025-02-21,Termo,Accesorios,Santa Fe,4,14200
+2025-01-03,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-09-01,Termo,Accesorios,Buenos Aires,3,14200
+2025-02-15,Mouse,Tecnología,Buenos Aires,5,9800
+2025-01-20,Lapicera,Papelería,Mendoza,2,600
+2025-07-23,Termo,Accesorios,Buenos Aires,-1,14200
+2025-10-18,Auriculares,Tecnología,Córdoba,3,25000
+2025-10-06,Auriculares,Tecnología,Mendoza,2,25000
+2025-04-09,Cuaderno,Papelería,Santa Fe,2,1200
+2025-04-06,Cuaderno,Papelería,Santa Fe,3,1200
+2025-03-31,Auriculares,Tecnología,Mendoza,4,25000
+2025-12-09,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-01-04,Mochila,Accesorios,Mendoza,2,18500
+2025-06-18,Mochila,Accesorios,Córdoba,3,18500
+2025-02-01,Mouse,Tecnología,Córdoba,4,9800
+2025-09-15,Mouse,Tecnología,Santa Fe,1,9800
+2025-07-08,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-08-21,Mouse,Tecnología,Santa Fe,4,9800
+2025-10-03,Mouse,Tecnología,Buenos Aires,2,9800
+2025-02-11,Auriculares,Tecnología,Mendoza,5,25000
+2025-10-16,Cuaderno,Papelería,Córdoba,5,1200
+2025-10-02,Lapicera,Papelería,Buenos Aires,3,600
+2025-12-15,Lapicera,Papelería,Mendoza,1,600
+2025-01-29,Termo,Accesorios,Buenos Aires,5,14200
+2025-10-14,Termo,Accesorios,Santa Fe,1,14200
+2025-04-22,Auriculares,Tecnología,Córdoba,1,25000
+2025-10-05,Cuaderno,Papelería,Córdoba,4,1200
+2025-03-11,Mouse,Tecnología,Mendoza,3,9800
+2025-07-13,Termo,Accesorios,Córdoba,5,14200
+2025-03-02,Lapicera,Papelería,Mendoza,5,600
+2025-01-02,Cuaderno,Papelería,Santa Fe,4,1200
+2025-09-30,Termo,Accesorios,Buenos Aires,2,14200
+2025-04-07,Mouse,Tecnología,Córdoba,1,9800
+2025-01-09,Lapicera,Papelería,Buenos Aires,1,600
+2025-11-03,Mouse,Tecnología,Córdoba,2,9800
+2025-04-30,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-04-30,Mouse,Tecnología,Santa Fe,5,9800
+2025-06-14,Lapicera,Papelería,Santa Fe,2,600
+2025-07-31,Mochila,Accesorios,Santa Fe,1,18500
+2025-03-31,Mouse,Tecnología,Mendoza,5,9800
+2025-11-26,Mouse,Tecnología,Mendoza,5,9800
+2025-03-18,Mochila,Accesorios,Mendoza,2,18500
+2025-04-26,Mochila,Accesorios,Buenos Aires,4,18500
+2025-08-02,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-11-28,Cuaderno,Papelería,Mendoza,3,1200
+2025-04-08,Cuaderno,Papelería,Santa Fe,4,1200
+2025-02-07,Lapicera,Papelería,Buenos Aires,4,600
+2025-06-05,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-09-03,Lapicera,Papelería,Buenos Aires,4,600
+2025-05-25,Termo,Accesorios,Mendoza,5,14200
+2025-07-04,Auriculares,Tecnología,Mendoza,4,25000
+2025-08-29,Mochila,Accesorios,Buenos Aires,3,18500
+2025-04-24,Mouse,Tecnología,Buenos Aires,1,9800
+2025-10-24,Mouse,Tecnología,Mendoza,3,9800
+2025-07-14,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-06-22,Mochila,Accesorios,Mendoza,4,18500
+2025-06-30,Lapicera,Papelería,Buenos Aires,5,600
+2025-10-05,Mouse,Tecnología,Córdoba,5,9800
+2025-12-09,Cuaderno,Papelería,Córdoba,4,1200
+2025-02-04,Mouse,Tecnología,Buenos Aires,1,9800
+2025-01-31,Auriculares,Tecnología,,4,25000
+2025-07-30,Cuaderno,Papelería,Córdoba,5,1200
+2025-05-27,Cuaderno,Papelería,Mendoza,2,1200
+2025-03-18,Lapicera,Papelería,Buenos Aires,5,600
+2025-05-17,Termo,Accesorios,Córdoba,3,14200
+2025-05-05,Mouse,Tecnología,Buenos Aires,3,9800
+2025-12-01,Mouse,Tecnología,Córdoba,1,9800
+2025-09-01,Cuaderno,Papelería,Córdoba,2,1200
+2025-11-27,Mochila,Accesorios,Córdoba,5,18500
+2025-12-21,Auriculares,Tecnología,Mendoza,3,25000
+2025-05-24,Auriculares,Tecnología,Córdoba,2,25000
+2025-04-17,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-10-16,Lapicera,Papelería,Mendoza,5,600
+2025-03-13,Mouse,Tecnología,Córdoba,5,9800
+2025-02-20,Termo,Accesorios,Buenos Aires,1,14200
+2025-11-01,Termo,Accesorios,Santa Fe,1,14200
+2025-08-19,Termo,Accesorios,Buenos Aires,3,14200
+2025-04-06,Mouse,Tecnología,Mendoza,1,9800
+2025-05-07,Mouse,Tecnología,Córdoba,1,9800
+2025-11-21,Lapicera,Papelería,Mendoza,3,600
+2025-06-07,Termo,Accesorios,Santa Fe,3,14200
+2025-08-09,Termo,Accesorios,,1,14200
+2025-02-17,Auriculares,Tecnología,,4,25000
+2025-02-13,Mouse,Tecnología,Buenos Aires,5,9800
+2025-03-28,Lapicera,Papelería,Santa Fe,3,600
+2025-03-27,Termo,Accesorios,Santa Fe,4,14200
+2025-07-04,Mochila,Accesorios,Buenos Aires,4,18500
+2025-02-24,Lapicera,Papelería,Santa Fe,1,600
+2025-11-14,Termo,Accesorios,Santa Fe,4,14200
+2025-11-30,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-04-13,Termo,Accesorios,Santa Fe,2,14200
+2025-05-30,Mouse,Tecnología,Mendoza,5,9800
+2025-05-24,Termo,Accesorios,Santa Fe,1,14200
+2025-10-07,Lapicera,Papelería,Córdoba,4,600
+2025-05-30,Mouse,Tecnología,Córdoba,4,9800
+2025-06-05,Lapicera,Papelería,Santa Fe,2,600
+2025-02-07,Termo,Accesorios,Mendoza,5,14200
+2025-12-21,Termo,Accesorios,Córdoba,3,14200
+2025-11-01,Mouse,Tecnología,Córdoba,1,9800
+2025-07-01,Lapicera,Papelería,Córdoba,5,600
+2025-07-24,Mochila,Accesorios,,1,18500
+2025-09-19,Mouse,Tecnología,Buenos Aires,4,9800
+2025-12-14,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-06-01,Termo,Accesorios,Córdoba,1,14200
+2025-06-28,Mochila,Accesorios,Santa Fe,4,18500
+2025-06-28,Termo,Accesorios,Córdoba,4,14200
+2025-02-04,Mochila,Accesorios,,1,18500
+2025-02-25,Mouse,Tecnología,Buenos Aires,2,9800
+2025-06-19,Auriculares,Tecnología,Mendoza,4,25000
+2025-04-05,Lapicera,Papelería,,4,600
+2025-04-12,Termo,Accesorios,,4,14200
+2025-05-23,Mouse,Tecnología,Córdoba,5,9800
+2025-04-06,Mochila,Accesorios,Santa Fe,2,18500
+2025-09-08,Auriculares,Tecnología,Santa Fe,5,25000
+2025-02-28,Mochila,Accesorios,Santa Fe,4,18500
+2025-12-28,Mochila,Accesorios,Córdoba,2,18500
+2025-03-01,Lapicera,Papelería,Santa Fe,2,600
+2025-03-12,Auriculares,Tecnología,Mendoza,4,25000
+2025-12-22,Mouse,Tecnología,Buenos Aires,5,9800
+2025-04-06,Mochila,Accesorios,Mendoza,5,18500
+2025-01-05,Termo,Accesorios,Buenos Aires,2,14200
+2025-09-16,Mouse,Tecnología,Mendoza,4,9800
+2025-08-16,Termo,Accesorios,Buenos Aires,1,14200
+2025-04-23,Mochila,Accesorios,Córdoba,3,18500
+2025-08-23,Auriculares,Tecnología,Mendoza,5,25000
+2025-05-18,Auriculares,Tecnología,Santa Fe,5,25000
+2025-08-14,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-05-07,Mochila,Accesorios,Córdoba,4,18500
+2025-02-14,Termo,Accesorios,Córdoba,2,14200
+2025-12-19,Mochila,Accesorios,Mendoza,2,18500
+2025-04-16,Cuaderno,Papelería,Santa Fe,5,1200
+2025-06-15,Mouse,Tecnología,Santa Fe,3,9800
+2025-09-21,Mouse,Tecnología,Córdoba,2,9800
+2025-01-31,Mochila,Accesorios,Buenos Aires,2,18500
+2025-05-07,Mouse,Tecnología,Mendoza,4,9800
+2025-11-18,Termo,Accesorios,Mendoza,4,14200
+2025-02-17,Termo,Accesorios,Santa Fe,3,14200
+2025-10-25,Cuaderno,Papelería,Córdoba,4,1200
+2025-02-02,Auriculares,Tecnología,Mendoza,2,25000
+2025-09-11,Mochila,Accesorios,Santa Fe,3,18500
+2025-10-17,Termo,Accesorios,Santa Fe,1,14200
+2025-08-24,Cuaderno,Papelería,Córdoba,-1,1200
+2025-08-08,Lapicera,Papelería,Buenos Aires,3,600
+2025-05-21,Cuaderno,Papelería,Santa Fe,3,1200
+2025-11-29,Lapicera,Papelería,Córdoba,4,600
+2025-04-30,Termo,Accesorios,,1,14200
+2025-03-09,Auriculares,Tecnología,Buenos Aires,-1,25000
+2025-12-23,Mochila,Accesorios,Córdoba,4,18500
+2025-04-28,Termo,Accesorios,Córdoba,1,14200
+2025-06-03,Lapicera,Papelería,Mendoza,2,600
+2025-02-05,Auriculares,Tecnología,Córdoba,5,25000
+2025-04-20,Mouse,Tecnología,Buenos Aires,4,9800
+2025-04-22,Cuaderno,Papelería,Córdoba,2,1200
+2025-07-16,Mochila,Accesorios,Mendoza,3,18500
+2025-11-27,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-05-26,Mouse,Tecnología,Córdoba,3,9800
+2025-04-07,Mouse,Tecnología,Mendoza,3,9800
+2025-05-03,Termo,Accesorios,Mendoza,1,14200
+2025-02-06,Auriculares,Tecnología,Córdoba,3,25000
+2025-10-19,Termo,Accesorios,Santa Fe,5,14200
+2025-02-07,Cuaderno,Papelería,Córdoba,1,1200
+2025-01-31,Termo,Accesorios,Santa Fe,5,14200
+2025-07-25,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-04-15,Lapicera,Papelería,Santa Fe,4,600
+2025-11-29,Mouse,Tecnología,Córdoba,3,9800
+2025-05-03,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-11-10,Auriculares,Tecnología,Córdoba,3,25000
+2025-03-31,Cuaderno,Papelería,Córdoba,2,1200
+2025-06-27,Auriculares,Tecnología,Santa Fe,2,25000
+2025-05-18,Mouse,Tecnología,Córdoba,1,9800
+2025-09-26,Cuaderno,Papelería,Santa Fe,5,1200
+2025-09-19,Mochila,Accesorios,Córdoba,4,18500
+2025-03-22,Mochila,Accesorios,Córdoba,5,18500
+2025-09-18,Cuaderno,Papelería,Córdoba,1,1200
+2025-07-16,Lapicera,Papelería,Buenos Aires,1,600
+2025-12-02,Termo,Accesorios,Buenos Aires,3,14200
+2025-06-13,Mochila,Accesorios,Córdoba,5,18500
+2025-01-27,Lapicera,Papelería,Buenos Aires,5,600
+2025-02-05,Termo,Accesorios,Santa Fe,3,14200
+2025-01-05,Mochila,Accesorios,Buenos Aires,3,18500
+2025-11-15,Lapicera,Papelería,Mendoza,3,600
+2025-04-11,Mouse,Tecnología,,2,9800
+2025-04-30,Auriculares,Tecnología,Santa Fe,-1,25000
+2025-12-03,Termo,Accesorios,Santa Fe,1,14200
+2025-08-03,Termo,Accesorios,Córdoba,2,14200
+2025-04-29,Auriculares,Tecnología,Mendoza,3,25000
+2025-10-25,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-08-11,Mouse,Tecnología,Buenos Aires,2,9800
+2025-07-21,Mouse,Tecnología,Santa Fe,3,9800
+2025-04-14,Lapicera,Papelería,Córdoba,2,600
+2025-06-10,Termo,Accesorios,Córdoba,5,14200
+2025-08-20,Mochila,Accesorios,Mendoza,3,18500
+2025-12-18,Mochila,Accesorios,Córdoba,2,18500
+2025-02-16,Mouse,Tecnología,Buenos Aires,3,9800
+2025-06-03,Mochila,Accesorios,Buenos Aires,1,18500
+2025-10-12,Mouse,Tecnología,Buenos Aires,1,9800
+2025-03-13,Cuaderno,Papelería,Córdoba,1,1200
+2025-03-08,Lapicera,Papelería,Mendoza,3,600
+2025-02-13,Auriculares,Tecnología,,1,25000
+2025-11-27,Termo,Accesorios,Buenos Aires,1,14200
+2025-06-19,Cuaderno,Papelería,Córdoba,4,1200
+2025-08-10,Mouse,Tecnología,,4,9800
+2025-03-30,Mochila,Accesorios,Buenos Aires,2,18500
+2025-03-18,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-09-03,Cuaderno,Papelería,Córdoba,3,1200
+2025-11-26,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-07-03,Termo,Accesorios,Mendoza,3,14200
+2025-07-18,Mochila,Accesorios,Buenos Aires,1,18500
+2025-05-24,Cuaderno,Papelería,Mendoza,5,1200
+2025-04-30,Lapicera,Papelería,Córdoba,2,600
+2025-01-29,Lapicera,Papelería,Mendoza,3,600
+2025-03-30,Lapicera,Papelería,Buenos Aires,5,600
+2025-07-03,Auriculares,Tecnología,Córdoba,3,25000
+2025-10-16,Lapicera,Papelería,Mendoza,5,600
+2025-02-16,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-01-01,Mochila,Accesorios,Buenos Aires,2,18500
+2025-06-15,Cuaderno,Papelería,Córdoba,2,1200
+2025-02-26,Auriculares,Tecnología,Santa Fe,1,25000
+2025-07-22,Auriculares,Tecnología,Córdoba,3,25000
+2025-03-22,Mouse,Tecnología,Mendoza,4,9800
+2025-10-15,Mouse,Tecnología,Santa Fe,2,9800
+2025-07-13,Mochila,Accesorios,Santa Fe,-1,18500
+2025-12-26,Auriculares,Tecnología,Mendoza,5,25000
+2025-11-10,Lapicera,Papelería,Córdoba,4,600
+2025-05-02,Mochila,Accesorios,Santa Fe,2,18500
+2025-12-29,Mouse,Tecnología,,4,9800
+2025-12-21,Cuaderno,Papelería,Santa Fe,3,1200
+2025-01-25,Termo,Accesorios,Mendoza,4,14200
+2025-09-10,Termo,Accesorios,Santa Fe,5,14200
+2025-10-23,Mouse,Tecnología,Buenos Aires,2,9800
+2025-01-18,Mochila,Accesorios,Córdoba,3,18500
+2025-06-25,Lapicera,Papelería,Mendoza,2,600
+2025-02-17,Mochila,Accesorios,Mendoza,1,18500
+2025-11-07,Termo,Accesorios,Buenos Aires,1,14200
+2025-04-08,Termo,Accesorios,Santa Fe,3,14200
+2025-07-21,Auriculares,Tecnología,Mendoza,-1,25000
+2025-02-14,Mochila,Accesorios,Mendoza,2,18500
+2025-11-23,Mochila,Accesorios,Córdoba,4,18500
+2025-07-23,Termo,Accesorios,Mendoza,3,14200
+2025-04-05,Mochila,Accesorios,Mendoza,3,18500
+2025-08-14,Termo,Accesorios,Santa Fe,2,14200
+2025-03-19,Mouse,Tecnología,Córdoba,1,9800
+2025-07-31,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-09-25,Termo,Accesorios,Mendoza,5,14200
+2025-02-10,Termo,Accesorios,Córdoba,5,14200
+2025-10-20,Mouse,Tecnología,Buenos Aires,1,9800
+2025-03-27,Lapicera,Papelería,Buenos Aires,2,600
+2025-12-16,Termo,Accesorios,Buenos Aires,2,14200
+2025-02-04,Cuaderno,Papelería,Mendoza,5,1200
+2025-05-22,Auriculares,Tecnología,Mendoza,1,25000
+2025-09-25,Termo,Accesorios,Córdoba,4,14200
+2025-10-26,Cuaderno,Papelería,Córdoba,5,1200
+2025-10-02,Mochila,Accesorios,Mendoza,3,18500
+2025-11-08,Termo,Accesorios,Córdoba,2,14200
+2025-11-08,Mouse,Tecnología,Mendoza,1,9800
+2025-12-20,Lapicera,Papelería,Córdoba,4,600
+2025-01-11,Mochila,Accesorios,Santa Fe,3,18500
+2025-12-23,Mouse,Tecnología,Córdoba,2,9800
+2025-08-15,Mochila,Accesorios,Santa Fe,4,18500
+2025-08-15,Lapicera,Papelería,Mendoza,4,600
+2025-01-29,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-03-11,Auriculares,Tecnología,Córdoba,2,25000
+2025-01-30,Lapicera,Papelería,Córdoba,4,600
+2025-04-12,Mochila,Accesorios,Santa Fe,4,18500
+2025-03-05,Mouse,Tecnología,Córdoba,2,9800
+2025-04-01,Termo,Accesorios,Santa Fe,3,14200
+2025-12-19,Cuaderno,Papelería,Santa Fe,1,1200
+2025-10-20,Lapicera,Papelería,Buenos Aires,2,600
+2025-07-29,Auriculares,Tecnología,Córdoba,1,25000
+2025-03-30,Auriculares,Tecnología,Córdoba,2,25000
+2025-06-06,Mouse,Tecnología,Santa Fe,4,9800
+2025-08-24,Mochila,Accesorios,Buenos Aires,4,18500
+2025-11-16,Termo,Accesorios,Córdoba,1,14200
+2025-07-11,Auriculares,Tecnología,Santa Fe,3,25000
+2025-06-22,Mochila,Accesorios,Santa Fe,3,18500
+2025-11-30,Mochila,Accesorios,Buenos Aires,2,18500
+2025-01-30,Auriculares,Tecnología,Mendoza,3,25000
+2025-12-02,Termo,Accesorios,Santa Fe,3,14200
+2025-01-19,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-10-01,Mouse,Tecnología,Mendoza,3,9800
+2025-12-03,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-05-13,Mouse,Tecnología,Buenos Aires,3,9800
+2025-04-25,Mouse,Tecnología,Santa Fe,4,9800
+2025-05-14,Auriculares,Tecnología,Santa Fe,4,25000
+2025-11-21,Auriculares,Tecnología,Córdoba,4,25000
+2025-12-15,Termo,Accesorios,Santa Fe,4,14200
+2025-03-12,Lapicera,Papelería,Santa Fe,4,600
+2025-08-23,Lapicera,Papelería,Santa Fe,2,600
+2025-11-20,Lapicera,Papelería,,1,600
+2025-03-28,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-03-08,Auriculares,Tecnología,Mendoza,4,25000
+2025-07-16,Cuaderno,Papelería,Córdoba,5,1200
+2025-01-08,Mochila,Accesorios,Buenos Aires,1,18500
+2025-05-08,Lapicera,Papelería,Santa Fe,3,600
+2025-10-29,Mochila,Accesorios,Buenos Aires,1,18500
+2025-05-29,Termo,Accesorios,Santa Fe,4,14200
+2025-06-25,Termo,Accesorios,Santa Fe,2,14200
+2025-07-26,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-01-12,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-01-20,Termo,Accesorios,Santa Fe,5,14200
+2025-01-25,Mouse,Tecnología,Córdoba,1,9800
+2025-08-16,Termo,Accesorios,Córdoba,5,14200
+2025-04-16,Mouse,Tecnología,Córdoba,3,9800
+2025-09-24,Mochila,Accesorios,Buenos Aires,4,18500
+2025-11-13,Cuaderno,Papelería,Santa Fe,1,1200
+2025-11-08,Lapicera,Papelería,Santa Fe,5,600
+2025-07-29,Mochila,Accesorios,Buenos Aires,1,18500
+2025-12-19,Termo,Accesorios,,2,14200
+2025-02-26,Auriculares,Tecnología,Mendoza,2,25000
+2025-02-08,Mouse,Tecnología,Córdoba,3,9800
+2025-06-01,Mochila,Accesorios,Mendoza,1,18500
+2025-01-21,Mochila,Accesorios,Santa Fe,3,18500
+2025-01-24,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-11-15,Mochila,Accesorios,Córdoba,3,18500
+2025-07-25,Termo,Accesorios,Mendoza,3,14200
+2025-09-02,Termo,Accesorios,Buenos Aires,1,14200
+2025-03-23,Cuaderno,Papelería,Mendoza,5,1200
+2025-08-13,Lapicera,Papelería,Mendoza,3,600
+2025-03-08,Termo,Accesorios,Mendoza,1,14200
+2025-02-02,Mochila,Accesorios,Santa Fe,1,18500
+2025-10-23,Mouse,Tecnología,Buenos Aires,3,9800
+2025-11-13,Cuaderno,Papelería,Mendoza,2,1200
+2025-11-25,Termo,Accesorios,Buenos Aires,5,14200
+2025-01-06,Mouse,Tecnología,Buenos Aires,5,9800
+2025-03-26,Cuaderno,Papelería,Mendoza,3,1200
+2025-01-26,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-05-01,Cuaderno,Papelería,Mendoza,4,1200
+2025-09-13,Termo,Accesorios,Santa Fe,1,14200
+2025-01-10,Cuaderno,Papelería,Mendoza,4,1200
+2025-02-16,Auriculares,Tecnología,Santa Fe,5,25000
+2025-08-22,Mochila,Accesorios,Santa Fe,1,18500
+2025-06-19,Auriculares,Tecnología,Mendoza,3,25000
+2025-12-04,Lapicera,Papelería,Córdoba,3,600
+2025-05-30,Auriculares,Tecnología,Santa Fe,1,25000
+2025-03-13,Mouse,Tecnología,Mendoza,1,9800
+2025-03-03,Termo,Accesorios,Buenos Aires,4,14200
+2025-06-23,Cuaderno,Papelería,Mendoza,1,1200
+2025-10-29,Cuaderno,Papelería,Mendoza,4,1200
+2025-03-10,Termo,Accesorios,Córdoba,5,14200
+2025-08-10,Auriculares,Tecnología,Mendoza,5,25000
+2025-12-21,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-11-07,Mochila,Accesorios,Mendoza,4,18500
+2025-05-08,Mochila,Accesorios,Mendoza,3,18500
+2025-03-10,Lapicera,Papelería,Mendoza,5,600
+2025-06-03,Mouse,Tecnología,Santa Fe,5,9800
+2025-11-16,Mouse,Tecnología,Santa Fe,3,9800
+2025-12-30,Mouse,Tecnología,Buenos Aires,5,9800
+2025-12-30,Cuaderno,Papelería,Santa Fe,5,1200
+2025-12-08,Mouse,Tecnología,Mendoza,5,9800
+2025-01-07,Auriculares,Tecnología,Córdoba,1,25000
+2025-01-29,Lapicera,Papelería,Santa Fe,2,600
+2025-03-16,Cuaderno,Papelería,Santa Fe,2,1200
+2025-08-20,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-12-23,Mochila,Accesorios,Córdoba,4,18500
+2025-12-17,Mochila,Accesorios,Córdoba,1,18500
+2025-08-15,Lapicera,Papelería,Santa Fe,5,600
+2025-04-10,Mochila,Accesorios,Mendoza,2,18500
+2025-03-30,Mouse,Tecnología,Córdoba,4,9800
+2025-05-16,Lapicera,Papelería,Buenos Aires,-1,600
+2025-08-27,Mouse,Tecnología,Buenos Aires,1,9800
+2025-01-27,Mouse,Tecnología,Santa Fe,4,9800
+2025-02-07,Mouse,Tecnología,Santa Fe,5,9800
+2025-02-04,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-06-28,Lapicera,Papelería,Buenos Aires,3,600
+2025-11-13,Auriculares,Tecnología,Mendoza,5,25000
+2025-01-05,Cuaderno,Papelería,Santa Fe,4,1200
+2025-11-15,Lapicera,Papelería,Córdoba,3,600
+2025-02-28,Termo,Accesorios,Santa Fe,5,14200
+2025-09-22,Mochila,Accesorios,Mendoza,4,18500
+2025-04-09,Mochila,Accesorios,Córdoba,1,18500
+2025-10-03,Auriculares,Tecnología,Córdoba,1,25000
+2025-04-20,Mouse,Tecnología,Mendoza,1,9800
+2025-08-11,Mouse,Tecnología,,2,9800
+2025-01-20,Cuaderno,Papelería,Córdoba,1,1200
+2025-02-06,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-07-27,Termo,Accesorios,Santa Fe,1,14200
+2025-01-04,Mouse,Tecnología,Córdoba,5,9800
+2025-07-03,Auriculares,Tecnología,Córdoba,3,25000
+2025-02-14,Mochila,Accesorios,Mendoza,4,18500
+2025-08-31,Lapicera,Papelería,Buenos Aires,2,600
+2025-10-07,Mochila,Accesorios,Buenos Aires,3,18500
+2025-11-28,Mochila,Accesorios,Córdoba,5,18500
+2025-01-22,Cuaderno,Papelería,Mendoza,5,1200
+2025-04-18,Mouse,Tecnología,Santa Fe,2,9800
+2025-09-20,Lapicera,Papelería,Buenos Aires,2,600
+2025-04-10,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-10-09,Termo,Accesorios,Córdoba,3,14200
+2025-04-12,Mouse,Tecnología,Mendoza,3,9800
+2025-05-01,Cuaderno,Papelería,Santa Fe,5,1200
+2025-09-06,Termo,Accesorios,Santa Fe,5,14200
+2025-03-20,Auriculares,Tecnología,Santa Fe,3,25000
+2025-06-10,Lapicera,Papelería,Buenos Aires,4,600
+2025-12-14,Mouse,Tecnología,Santa Fe,4,9800
+2025-06-06,Termo,Accesorios,Córdoba,2,14200
+2025-05-24,Lapicera,Papelería,Buenos Aires,3,600
+2025-02-08,Cuaderno,Papelería,Córdoba,5,1200
+2025-04-19,Cuaderno,Papelería,Santa Fe,5,1200
+2025-12-01,Lapicera,Papelería,Santa Fe,4,600
+2025-05-29,Lapicera,Papelería,Mendoza,5,600
+2025-09-15,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-03-13,Termo,Accesorios,Buenos Aires,2,14200
+2025-03-16,Mouse,Tecnología,Mendoza,3,9800
+2025-04-29,Cuaderno,Papelería,Santa Fe,3,1200
+2025-09-23,Mochila,Accesorios,Mendoza,4,18500
+2025-01-21,Mouse,Tecnología,Santa Fe,1,9800
+2025-05-21,Mouse,Tecnología,Santa Fe,5,9800
+2025-12-01,Termo,Accesorios,Santa Fe,5,14200
+2025-09-22,Mochila,Accesorios,Mendoza,2,18500
+2025-06-26,Termo,Accesorios,,5,14200
+2025-08-14,Lapicera,Papelería,Buenos Aires,1,600
+2025-03-18,Lapicera,Papelería,Buenos Aires,3,600
+2025-12-05,Lapicera,Papelería,Mendoza,3,600
+2025-09-03,Termo,Accesorios,Buenos Aires,5,14200
+2025-01-12,Lapicera,Papelería,Córdoba,2,600
+2025-11-19,Auriculares,Tecnología,Córdoba,5,25000
+2025-04-03,Auriculares,Tecnología,Mendoza,5,25000
+2025-12-05,Mochila,Accesorios,Córdoba,2,18500
+2025-09-04,Lapicera,Papelería,Buenos Aires,4,600
+2025-04-04,Auriculares,Tecnología,Santa Fe,2,25000
+2025-08-21,Auriculares,Tecnología,Córdoba,2,25000
+2025-01-09,Lapicera,Papelería,Mendoza,2,600
+2025-11-11,Auriculares,Tecnología,Córdoba,5,25000
+2025-09-04,Mouse,Tecnología,Buenos Aires,-1,9800
+2025-12-14,Mouse,Tecnología,Mendoza,5,9800
+2025-12-24,Auriculares,Tecnología,Mendoza,2,25000
+2025-07-15,Mochila,Accesorios,Córdoba,4,18500
+2025-04-30,Cuaderno,Papelería,Santa Fe,5,1200
+2025-04-07,Cuaderno,Papelería,Córdoba,5,1200
+2025-07-12,Mouse,Tecnología,Buenos Aires,3,9800
+2025-08-07,Mouse,Tecnología,Santa Fe,3,9800
+2025-07-07,Auriculares,Tecnología,Santa Fe,4,25000
+2025-10-13,Termo,Accesorios,Buenos Aires,3,14200
+2025-06-07,Auriculares,Tecnología,Santa Fe,4,25000
+2025-12-04,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-02-21,Lapicera,Papelería,Mendoza,3,600
+2025-12-17,Mouse,Tecnología,Córdoba,2,9800
+2025-02-16,Lapicera,Papelería,Mendoza,5,600
+2025-04-24,Mochila,Accesorios,Córdoba,5,18500
+2025-07-25,Auriculares,Tecnología,Santa Fe,5,25000
+2025-03-31,Mouse,Tecnología,,4,9800
+2025-09-23,Mochila,Accesorios,Buenos Aires,1,18500
+2025-12-24,Lapicera,Papelería,Buenos Aires,1,600
+2025-03-22,Cuaderno,Papelería,Santa Fe,4,1200
+2025-10-28,Lapicera,Papelería,Córdoba,1,600
+2025-10-14,Auriculares,Tecnología,Santa Fe,3,25000
+2025-11-07,Lapicera,Papelería,Mendoza,4,600
+2025-07-28,Auriculares,Tecnología,Córdoba,5,25000
+2025-03-01,Auriculares,Tecnología,Santa Fe,5,25000
+2025-12-22,Termo,Accesorios,Mendoza,5,14200
+2025-06-23,Termo,Accesorios,Mendoza,5,14200
+2025-05-13,Cuaderno,Papelería,Mendoza,2,1200
+2025-06-11,Termo,Accesorios,Santa Fe,5,14200
+2025-05-15,Lapicera,Papelería,Santa Fe,1,600
+2025-06-25,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-10-21,Mochila,Accesorios,Buenos Aires,2,18500
+2025-05-04,Mochila,Accesorios,Buenos Aires,2,18500
+2025-11-13,Mochila,Accesorios,Buenos Aires,1,18500
+2025-12-06,Termo,Accesorios,Córdoba,5,14200
+2025-07-10,Auriculares,Tecnología,Santa Fe,4,25000
+2025-10-22,Mochila,Accesorios,Mendoza,2,18500
+2025-05-24,Termo,Accesorios,Buenos Aires,5,14200
+2025-08-05,Termo,Accesorios,Córdoba,5,14200
+2025-03-31,Termo,Accesorios,Córdoba,5,14200
+2025-01-07,Mouse,Tecnología,Buenos Aires,4,9800
+2025-11-10,Mochila,Accesorios,Buenos Aires,5,18500
+2025-11-10,Mochila,Accesorios,Santa Fe,2,18500
+2025-12-25,Mochila,Accesorios,Santa Fe,4,18500
+2025-03-09,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-10-12,Termo,Accesorios,Mendoza,2,14200
+2025-03-18,Termo,Accesorios,Córdoba,2,14200
+2025-11-19,Auriculares,Tecnología,Santa Fe,4,25000
+2025-10-18,Cuaderno,Papelería,Mendoza,1,1200
+2025-05-11,Termo,Accesorios,Córdoba,4,14200
+2025-07-04,Auriculares,Tecnología,,3,25000
+2025-12-14,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-03-31,Mochila,Accesorios,Santa Fe,3,18500
+2025-08-17,Cuaderno,Papelería,Mendoza,5,1200
+2025-03-16,Lapicera,Papelería,Santa Fe,4,600
+2025-02-06,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-05-30,Mouse,Tecnología,Santa Fe,5,9800
+2025-08-16,Mochila,Accesorios,Mendoza,4,18500
+2025-03-06,Mouse,Tecnología,Buenos Aires,3,9800
+2025-02-10,Lapicera,Papelería,Buenos Aires,4,600
+2025-08-31,Auriculares,Tecnología,Córdoba,1,25000
+2025-02-12,Cuaderno,Papelería,Santa Fe,5,1200
+2025-07-19,Mochila,Accesorios,Buenos Aires,2,18500
+2025-03-06,Lapicera,Papelería,Buenos Aires,1,600
+2025-06-16,Termo,Accesorios,Mendoza,5,14200
+2025-03-11,Mouse,Tecnología,Buenos Aires,5,9800
+2025-11-22,Auriculares,Tecnología,Mendoza,5,25000
+2025-06-27,Termo,Accesorios,Buenos Aires,1,14200
+2025-05-14,Lapicera,Papelería,,1,600
+2025-03-11,Mochila,Accesorios,Santa Fe,4,18500
+2025-09-09,Termo,Accesorios,Santa Fe,1,14200
+2025-11-02,Lapicera,Papelería,Córdoba,5,600
+2025-10-15,Termo,Accesorios,Mendoza,2,14200
+2025-07-19,Termo,Accesorios,Buenos Aires,3,14200
+2025-09-22,Auriculares,Tecnología,Santa Fe,3,25000
+2025-05-18,Termo,Accesorios,Buenos Aires,1,14200
+2025-11-23,Termo,Accesorios,Mendoza,3,14200
+2025-06-14,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-02-22,Mochila,Accesorios,Santa Fe,2,18500
+2025-04-30,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-06-09,Termo,Accesorios,Santa Fe,4,14200
+2025-02-11,Lapicera,Papelería,Córdoba,3,600
+2025-08-29,Lapicera,Papelería,Buenos Aires,3,600
+2025-03-04,Mouse,Tecnología,Buenos Aires,4,9800
+2025-01-18,Lapicera,Papelería,Mendoza,1,600
+2025-08-31,Termo,Accesorios,Santa Fe,3,14200
+2025-10-09,Auriculares,Tecnología,Córdoba,3,25000
+2025-07-04,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-01-08,Lapicera,Papelería,Santa Fe,5,600
+2025-01-05,Cuaderno,Papelería,Mendoza,5,1200
+2025-05-08,Lapicera,Papelería,Mendoza,1,600
+2025-11-17,Cuaderno,Papelería,Córdoba,3,1200
+2025-02-24,Lapicera,Papelería,Mendoza,2,600
+2025-11-27,Mochila,Accesorios,,2,18500
+2025-03-10,Mochila,Accesorios,Córdoba,4,18500
+2025-10-05,Mouse,Tecnología,Mendoza,2,9800
+2025-06-15,Mouse,Tecnología,Mendoza,3,9800
+2025-10-11,Lapicera,Papelería,Córdoba,5,600
+2025-05-15,Auriculares,Tecnología,,4,25000
+2025-07-14,Mouse,Tecnología,Buenos Aires,1,9800
+2025-11-14,Lapicera,Papelería,Santa Fe,1,600
+2025-07-18,Lapicera,Papelería,Mendoza,5,600
+2025-07-29,Mouse,Tecnología,Santa Fe,1,9800
+2025-01-23,Lapicera,Papelería,Buenos Aires,1,600
+2025-02-20,Cuaderno,Papelería,Mendoza,4,1200
+2025-05-12,Cuaderno,Papelería,Santa Fe,2,1200
+2025-04-17,Mouse,Tecnología,Mendoza,1,9800
+2025-07-04,Auriculares,Tecnología,Mendoza,3,25000
+2025-11-12,Mochila,Accesorios,Córdoba,1,18500
+2025-04-21,Auriculares,Tecnología,Córdoba,1,25000
+2025-04-08,Lapicera,Papelería,Buenos Aires,5,600
+2025-10-13,Termo,Accesorios,Córdoba,5,14200
+2025-12-07,Termo,Accesorios,Córdoba,2,14200
+2025-09-16,Mochila,Accesorios,Buenos Aires,5,18500
+2025-06-30,Mochila,Accesorios,Santa Fe,3,18500
+2025-06-15,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-10-09,Mouse,Tecnología,Santa Fe,3,9800
+2025-07-23,Cuaderno,Papelería,Córdoba,3,1200
+2025-06-04,Cuaderno,Papelería,Santa Fe,2,1200
+2025-12-20,Mochila,Accesorios,Buenos Aires,1,18500
+2025-03-12,Mochila,Accesorios,Santa Fe,5,18500
+2025-06-03,Cuaderno,Papelería,Mendoza,5,1200
+2025-06-16,Termo,Accesorios,Buenos Aires,4,14200
+2025-10-23,Cuaderno,Papelería,Santa Fe,1,1200
+2025-02-10,Cuaderno,Papelería,Santa Fe,3,1200
+2025-03-03,Lapicera,Papelería,Córdoba,4,600
+2025-06-13,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-01-26,Mouse,Tecnología,Mendoza,4,9800
+2025-02-16,Lapicera,Papelería,Mendoza,3,600
+2025-06-22,Cuaderno,Papelería,Mendoza,5,1200
+2025-05-15,Cuaderno,Papelería,Mendoza,5,1200
+2025-03-11,Termo,Accesorios,Buenos Aires,4,14200
+2025-10-15,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-06-15,Mouse,Tecnología,Córdoba,1,9800
+2025-06-28,Lapicera,Papelería,Santa Fe,3,600
+2025-06-06,Lapicera,Papelería,Santa Fe,5,600
+2025-11-16,Lapicera,Papelería,Mendoza,1,600
+2025-12-17,Mochila,Accesorios,Buenos Aires,1,18500
+2025-11-14,Lapicera,Papelería,Santa Fe,1,600
+2025-06-06,Termo,Accesorios,Mendoza,1,14200
+2025-04-19,Lapicera,Papelería,Santa Fe,5,600
+2025-03-14,Mouse,Tecnología,Córdoba,4,9800
+2025-01-23,Mochila,Accesorios,Buenos Aires,1,18500
+2025-11-13,Mochila,Accesorios,Córdoba,-1,18500
+2025-07-18,Mouse,Tecnología,Santa Fe,-1,9800
+2025-11-29,Termo,Accesorios,Buenos Aires,4,14200
+2025-06-11,Termo,Accesorios,Córdoba,2,14200
+2025-10-15,Mouse,Tecnología,Córdoba,1,9800
+2025-06-20,Termo,Accesorios,,2,14200
+2025-07-01,Mouse,Tecnología,Santa Fe,2,9800
+2025-05-22,Cuaderno,Papelería,Santa Fe,4,1200
+2025-01-16,Auriculares,Tecnología,Santa Fe,2,25000
+2025-12-03,Lapicera,Papelería,Córdoba,4,600
+2025-11-17,Mouse,Tecnología,Buenos Aires,4,9800
+2025-06-09,Auriculares,Tecnología,Santa Fe,4,25000
+2025-03-12,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-09-26,Lapicera,Papelería,Mendoza,2,600
+2025-03-22,Mochila,Accesorios,Córdoba,5,18500
+2025-04-05,Mochila,Accesorios,Buenos Aires,1,18500
+2025-07-31,Termo,Accesorios,Santa Fe,4,14200
+2025-11-23,Mouse,Tecnología,Santa Fe,2,9800
+2025-04-05,Cuaderno,Papelería,Santa Fe,5,1200
+2025-04-29,Lapicera,Papelería,Córdoba,3,600
+2025-03-10,Auriculares,Tecnología,Mendoza,3,25000
+2025-08-31,Lapicera,Papelería,Buenos Aires,2,600
+2025-01-08,Mochila,Accesorios,Mendoza,2,18500
+2025-04-15,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-06-16,Termo,Accesorios,Buenos Aires,4,14200
+2025-07-14,Mouse,Tecnología,Santa Fe,4,9800
+2025-11-01,Auriculares,Tecnología,Córdoba,5,25000
+2025-01-22,Lapicera,Papelería,Mendoza,1,600
+2025-11-19,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-05-27,Termo,Accesorios,Buenos Aires,4,14200
+2025-12-20,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-09-14,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-03-11,Termo,Accesorios,Mendoza,3,14200
+2025-10-30,Mouse,Tecnología,Buenos Aires,4,9800
+2025-11-29,Mouse,Tecnología,Buenos Aires,1,9800
+2025-11-21,Mochila,Accesorios,Córdoba,5,18500
+2025-09-19,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-03-29,Mochila,Accesorios,Buenos Aires,2,18500
+2025-12-31,Cuaderno,Papelería,Mendoza,3,1200
+2025-08-17,Mochila,Accesorios,Buenos Aires,1,18500
+2025-01-02,Auriculares,Tecnología,Santa Fe,1,25000
+2025-10-06,Cuaderno,Papelería,Mendoza,2,1200
+2025-08-21,Termo,Accesorios,Mendoza,-1,14200
+2025-10-08,Mochila,Accesorios,Buenos Aires,1,18500
+2025-06-28,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-06-02,Mochila,Accesorios,Córdoba,1,18500
+2025-03-24,Mouse,Tecnología,Santa Fe,5,9800
+2025-10-21,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-01-19,Cuaderno,Papelería,Santa Fe,3,1200
+2025-02-04,Termo,Accesorios,Córdoba,3,14200
+2025-05-21,Mochila,Accesorios,Mendoza,5,18500
+2025-01-30,Cuaderno,Papelería,Córdoba,4,1200
+2025-12-28,Mochila,Accesorios,Mendoza,5,18500
+2025-10-22,Auriculares,Tecnología,Santa Fe,2,25000
+2025-11-20,Termo,Accesorios,Mendoza,2,14200
+2025-05-29,Lapicera,Papelería,,1,600
+2025-03-02,Mouse,Tecnología,Buenos Aires,5,9800
+2025-06-20,Mochila,Accesorios,Buenos Aires,1,18500
+2025-05-11,Cuaderno,Papelería,Santa Fe,3,1200
+2025-01-04,Cuaderno,Papelería,Santa Fe,3,1200
+2025-01-15,Lapicera,Papelería,Buenos Aires,3,600
+2025-09-03,Termo,Accesorios,Córdoba,2,14200
+2025-10-02,Mochila,Accesorios,Mendoza,4,18500
+2025-09-24,Mochila,Accesorios,Santa Fe,5,18500
+2025-12-17,Mochila,Accesorios,Santa Fe,1,18500
+2025-01-16,Mochila,Accesorios,Mendoza,5,18500
+2025-07-19,Lapicera,Papelería,Córdoba,3,600
+2025-01-17,Mochila,Accesorios,Mendoza,1,18500
+2025-08-20,Mochila,Accesorios,Buenos Aires,5,18500
+2025-01-20,Lapicera,Papelería,Córdoba,4,600
+2025-09-14,Lapicera,Papelería,Buenos Aires,3,600
+2025-09-26,Mochila,Accesorios,Santa Fe,2,18500
+2025-09-22,Mouse,Tecnología,Buenos Aires,2,9800
+2025-09-25,Cuaderno,Papelería,Córdoba,3,1200
+2025-11-01,Cuaderno,Papelería,Santa Fe,4,1200
+2025-12-04,Mouse,Tecnología,Santa Fe,1,9800
+2025-04-18,Mochila,Accesorios,Buenos Aires,2,18500
+2025-08-14,Mouse,Tecnología,Córdoba,3,9800
+2025-01-08,Auriculares,Tecnología,Córdoba,2,25000
+2025-05-19,Lapicera,Papelería,Santa Fe,5,600
+2025-11-10,Mochila,Accesorios,Mendoza,1,18500
+2025-12-12,Cuaderno,Papelería,Córdoba,4,1200
+2025-04-02,Mouse,Tecnología,Mendoza,5,9800
+2025-04-12,Mouse,Tecnología,Córdoba,4,9800
+2025-12-24,Termo,Accesorios,Córdoba,4,14200
+2025-08-27,Termo,Accesorios,Buenos Aires,2,14200
+2025-05-13,Mochila,Accesorios,Mendoza,2,18500
+2025-06-16,Termo,Accesorios,Mendoza,1,14200
+2025-09-03,Termo,Accesorios,Buenos Aires,3,14200
+2025-03-07,Auriculares,Tecnología,Córdoba,4,25000
+2025-06-16,Auriculares,Tecnología,Córdoba,3,25000
+2025-07-31,Lapicera,Papelería,Buenos Aires,5,600
+2025-02-03,Mochila,Accesorios,Buenos Aires,5,18500
+2025-10-18,Mochila,Accesorios,Buenos Aires,2,18500
+2025-12-31,Auriculares,Tecnología,Mendoza,1,25000
+2025-10-12,Cuaderno,Papelería,Mendoza,2,1200
+2025-11-03,Cuaderno,Papelería,Mendoza,3,1200
+2025-02-16,Lapicera,Papelería,Buenos Aires,5,600
+2025-01-01,Lapicera,Papelería,Buenos Aires,4,600
+2025-10-23,Termo,Accesorios,Buenos Aires,2,14200
+2025-10-19,Mouse,Tecnología,Santa Fe,4,9800
+2025-02-15,Auriculares,Tecnología,Córdoba,5,25000
+2025-03-07,Mochila,Accesorios,Córdoba,3,18500
+2025-01-01,Mouse,Tecnología,Santa Fe,1,9800
+2025-05-01,Termo,Accesorios,Mendoza,3,14200
+2025-08-11,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-07-16,Mochila,Accesorios,Mendoza,2,18500
+2025-03-06,Lapicera,Papelería,Córdoba,1,600
+2025-09-07,Mouse,Tecnología,Mendoza,2,9800
+2025-08-01,Termo,Accesorios,Mendoza,5,14200
+2025-10-10,Termo,Accesorios,Mendoza,3,14200
+2025-01-04,Auriculares,Tecnología,Mendoza,2,25000
+2025-10-07,Auriculares,Tecnología,Santa Fe,1,25000
+2025-12-27,Mochila,Accesorios,Córdoba,5,18500
+2025-03-14,Mouse,Tecnología,Santa Fe,4,9800
+2025-11-09,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-12-09,Cuaderno,Papelería,Santa Fe,5,1200
+2025-01-06,Termo,Accesorios,Mendoza,5,14200
+2025-06-19,Termo,Accesorios,Santa Fe,3,14200
+2025-11-02,Mouse,Tecnología,Santa Fe,5,9800
+2025-10-24,Lapicera,Papelería,Córdoba,3,600
+2025-05-27,Termo,Accesorios,Córdoba,2,14200
+2025-05-23,Mochila,Accesorios,Buenos Aires,5,18500
+2025-01-08,Mouse,Tecnología,Córdoba,5,9800
+2025-03-19,Mouse,Tecnología,Mendoza,3,9800
+2025-12-25,Lapicera,Papelería,Mendoza,2,600
+2025-06-25,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-09-11,Termo,Accesorios,Mendoza,2,14200
+2025-03-27,Lapicera,Papelería,Santa Fe,1,600
+2025-03-01,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-09-30,Lapicera,Papelería,Mendoza,4,600
+2025-08-11,Cuaderno,Papelería,Santa Fe,4,1200
+2025-09-29,Mouse,Tecnología,Córdoba,1,9800
+2025-08-10,Auriculares,Tecnología,Santa Fe,3,25000
+2025-05-11,Mouse,Tecnología,Mendoza,4,9800
+2025-12-11,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-04-03,Mochila,Accesorios,Córdoba,-1,18500
+2025-02-20,Auriculares,Tecnología,Córdoba,4,25000
+2025-05-09,Lapicera,Papelería,Córdoba,1,600
+2025-11-01,Mouse,Tecnología,Buenos Aires,5,9800
+2025-03-03,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-10-17,Lapicera,Papelería,Córdoba,2,600
+2025-02-08,Mouse,Tecnología,Mendoza,3,9800
+2025-12-08,Mochila,Accesorios,Santa Fe,2,18500
+2025-02-01,Termo,Accesorios,Mendoza,3,14200
+2025-05-16,Lapicera,Papelería,Mendoza,1,600
+2025-11-09,Termo,Accesorios,Buenos Aires,4,14200
+2025-08-09,Lapicera,Papelería,Córdoba,4,600
+2025-02-07,Cuaderno,Papelería,,4,1200
+2025-12-01,Mouse,Tecnología,Córdoba,1,9800
+2025-12-25,Mochila,Accesorios,,5,18500
+2025-09-09,Termo,Accesorios,Mendoza,4,14200
+2025-02-05,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-09-04,Cuaderno,Papelería,Santa Fe,3,1200
+2025-11-20,Mouse,Tecnología,Córdoba,3,9800
+2025-02-11,Termo,Accesorios,Santa Fe,2,14200
+2025-07-16,Mouse,Tecnología,Buenos Aires,3,9800
+2025-11-19,Mouse,Tecnología,Santa Fe,4,9800
+2025-04-08,Lapicera,Papelería,,2,600
+2025-05-03,Termo,Accesorios,Mendoza,1,14200
+2025-09-13,Auriculares,Tecnología,Mendoza,1,25000
+2025-01-22,Termo,Accesorios,Córdoba,2,14200
+2025-08-23,Mouse,Tecnología,Buenos Aires,5,9800
+2025-03-14,Termo,Accesorios,Córdoba,4,14200
+2025-05-05,Mouse,Tecnología,Buenos Aires,1,9800
+2025-06-07,Cuaderno,Papelería,Mendoza,5,1200
+2025-02-24,Cuaderno,Papelería,Mendoza,5,1200
+2025-04-14,Termo,Accesorios,Santa Fe,4,14200
+2025-10-22,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-01-24,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-08-01,Lapicera,Papelería,Santa Fe,5,600
+2025-10-25,Cuaderno,Papelería,Buenos Aires,1,1200
+2025-07-12,Lapicera,Papelería,Córdoba,-1,600
+2025-02-15,Mouse,Tecnología,Santa Fe,4,9800
+2025-09-01,Mouse,Tecnología,Buenos Aires,2,9800
+2025-08-19,Termo,Accesorios,Buenos Aires,2,14200
+2025-04-03,Mouse,Tecnología,Mendoza,5,9800
+2025-06-04,Mochila,Accesorios,Mendoza,1,18500
+2025-09-29,Cuaderno,Papelería,Santa Fe,5,1200
+2025-11-17,Mouse,Tecnología,Buenos Aires,3,9800
+2025-03-18,Mouse,Tecnología,Mendoza,4,9800
+2025-01-23,Cuaderno,Papelería,Santa Fe,3,1200
+2025-11-12,Termo,Accesorios,Córdoba,1,14200
+2025-04-01,Lapicera,Papelería,Córdoba,4,600
+2025-05-01,Mouse,Tecnología,Mendoza,5,9800
+2025-12-13,Mochila,Accesorios,Buenos Aires,1,18500
+2025-07-31,Lapicera,Papelería,Mendoza,2,600
+2025-01-28,Termo,Accesorios,Buenos Aires,2,14200
+2025-07-18,Mochila,Accesorios,Buenos Aires,4,18500
+2025-05-19,Lapicera,Papelería,Santa Fe,2,600
+2025-05-24,Lapicera,Papelería,Córdoba,4,600
+2025-06-25,Lapicera,Papelería,Santa Fe,5,600
+2025-11-10,Lapicera,Papelería,Buenos Aires,1,600
+2025-04-21,Auriculares,Tecnología,Mendoza,4,25000
+2025-05-07,Lapicera,Papelería,Santa Fe,4,600
+2025-10-30,Lapicera,Papelería,Córdoba,4,600
+2025-08-29,Mouse,Tecnología,Córdoba,4,9800
+2025-12-23,Cuaderno,Papelería,Mendoza,4,1200
+2025-01-07,Mouse,Tecnología,Mendoza,2,9800
+2025-11-28,Cuaderno,Papelería,Córdoba,4,1200
+2025-08-24,Auriculares,Tecnología,Córdoba,4,25000
+2025-12-27,Termo,Accesorios,Buenos Aires,3,14200
+2025-01-01,Mouse,Tecnología,Córdoba,4,9800
+2025-01-17,Mochila,Accesorios,Mendoza,3,18500
+2025-10-22,Lapicera,Papelería,Córdoba,5,600
+2025-01-29,Auriculares,Tecnología,Santa Fe,1,25000
+2025-11-13,Cuaderno,Papelería,Santa Fe,3,1200
+2025-02-04,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-02-28,Mouse,Tecnología,Mendoza,5,9800
+2025-04-26,Mochila,Accesorios,Santa Fe,3,18500
+2025-01-28,Cuaderno,Papelería,Santa Fe,3,1200
+2025-03-04,Termo,Accesorios,Santa Fe,4,14200
+2025-12-21,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-04-02,Mochila,Accesorios,Córdoba,1,18500
+2025-03-17,Termo,Accesorios,Buenos Aires,2,14200
+2025-05-31,Termo,Accesorios,Buenos Aires,4,14200
+2025-11-27,Cuaderno,Papelería,Santa Fe,2,1200
+2025-04-29,Auriculares,Tecnología,Santa Fe,4,25000
+2025-06-17,Termo,Accesorios,Mendoza,4,14200
+2025-06-06,Lapicera,Papelería,Santa Fe,2,600
+2025-01-25,Lapicera,Papelería,Santa Fe,3,600
+2025-03-24,Mouse,Tecnología,Santa Fe,2,9800
+2025-12-21,Mouse,Tecnología,Buenos Aires,2,9800
+2025-06-12,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-10-15,Mouse,Tecnología,Córdoba,3,9800
+2025-08-18,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-07-27,Termo,Accesorios,Buenos Aires,4,14200
+2025-10-07,Auriculares,Tecnología,Santa Fe,3,25000
+2025-10-21,Mouse,Tecnología,Buenos Aires,5,9800
+2025-06-23,Mouse,Tecnología,Córdoba,4,9800
+2025-10-10,Cuaderno,Papelería,Santa Fe,1,1200
+2025-08-17,Mochila,Accesorios,Córdoba,3,18500
+2025-10-26,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-08-17,Mouse,Tecnología,Córdoba,5,9800
+2025-11-05,Auriculares,Tecnología,Córdoba,3,25000
+2025-08-07,Mochila,Accesorios,,3,18500
+2025-06-07,Termo,Accesorios,Córdoba,2,14200
+2025-08-01,Termo,Accesorios,Santa Fe,2,14200
+2025-08-06,Mouse,Tecnología,Mendoza,2,9800
+2025-03-15,Lapicera,Papelería,Santa Fe,4,600
+2025-06-21,Cuaderno,Papelería,,1,1200
+2025-05-20,Termo,Accesorios,Buenos Aires,5,14200
+2025-03-12,Lapicera,Papelería,Buenos Aires,4,600
+2025-06-04,Auriculares,Tecnología,Santa Fe,4,25000
+2025-01-14,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-11-22,Termo,Accesorios,Córdoba,3,14200
+2025-12-19,Mouse,Tecnología,Buenos Aires,1,9800
+2025-02-04,Auriculares,Tecnología,Santa Fe,5,25000
+2025-05-13,Mouse,Tecnología,Mendoza,1,9800
+2025-01-09,Mochila,Accesorios,Buenos Aires,5,18500
+2025-12-21,Lapicera,Papelería,Santa Fe,2,600
+2025-11-22,Mochila,Accesorios,Córdoba,3,18500
+2025-02-09,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-03-27,Auriculares,Tecnología,Santa Fe,3,25000
+2025-06-04,Mochila,Accesorios,Santa Fe,1,18500
+2025-03-15,Cuaderno,Papelería,Buenos Aires,5,1200
+2025-07-30,Mochila,Accesorios,Buenos Aires,1,18500
+2025-04-07,Auriculares,Tecnología,Córdoba,4,25000
+2025-03-09,Cuaderno,Papelería,Mendoza,3,1200
+2025-08-15,Auriculares,Tecnología,Santa Fe,2,25000
+2025-03-02,Lapicera,Papelería,Buenos Aires,2,600
+2025-04-18,Lapicera,Papelería,Córdoba,4,600
+2025-02-09,Cuaderno,Papelería,Mendoza,4,1200
+2025-12-04,Auriculares,Tecnología,Córdoba,4,25000
+2025-02-03,Mochila,Accesorios,Córdoba,1,18500
+2025-04-16,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-03-16,Mouse,Tecnología,Santa Fe,5,9800
+2025-09-14,Mouse,Tecnología,Buenos Aires,5,9800
+2025-10-24,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-10-03,Cuaderno,Papelería,Córdoba,2,1200
+2025-09-01,Mochila,Accesorios,Buenos Aires,4,18500
+2025-07-01,Termo,Accesorios,Mendoza,2,14200
+2025-06-10,Cuaderno,Papelería,Mendoza,1,1200
+2025-07-04,Mouse,Tecnología,Santa Fe,5,9800
+2025-09-10,Cuaderno,Papelería,Mendoza,3,1200
+2025-12-18,Termo,Accesorios,Buenos Aires,5,14200
+2025-08-08,Lapicera,Papelería,Córdoba,4,600
+2025-01-07,Mouse,Tecnología,Mendoza,1,9800
+2025-12-13,Cuaderno,Papelería,Córdoba,2,1200
+2025-02-22,Mouse,Tecnología,Buenos Aires,1,9800
+2025-04-13,Auriculares,Tecnología,Mendoza,1,25000
+2025-09-13,Mochila,Accesorios,Santa Fe,4,18500
+2025-07-27,Termo,Accesorios,Santa Fe,2,14200
+2025-05-09,Termo,Accesorios,Mendoza,2,14200
+2025-02-20,Mouse,Tecnología,Córdoba,1,9800
+2025-04-02,Termo,Accesorios,Santa Fe,2,14200
+2025-02-09,Mouse,Tecnología,Mendoza,4,9800
+2025-09-09,Auriculares,Tecnología,Santa Fe,5,25000
+2025-10-07,Cuaderno,Papelería,Córdoba,4,1200
+2025-08-19,Mochila,Accesorios,Mendoza,4,18500
+2025-10-13,Mouse,Tecnología,Santa Fe,2,9800
+2025-07-19,Termo,Accesorios,Córdoba,5,14200
+2025-12-17,Auriculares,Tecnología,Mendoza,4,25000
+2025-01-29,Termo,Accesorios,Santa Fe,4,14200
+2025-12-13,Mochila,Accesorios,Santa Fe,3,18500
+2025-03-07,Mochila,Accesorios,,5,18500
+2025-06-24,Termo,Accesorios,Córdoba,4,14200
+2025-06-29,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-02-13,Mouse,Tecnología,Córdoba,3,9800
+2025-10-03,Mochila,Accesorios,Córdoba,4,18500
+2025-09-21,Termo,Accesorios,Santa Fe,1,14200
+2025-06-12,Termo,Accesorios,Mendoza,3,14200
+2025-02-21,Mouse,Tecnología,Buenos Aires,3,9800
+2025-12-08,Mochila,Accesorios,Buenos Aires,5,18500
+2025-04-14,Termo,Accesorios,Córdoba,5,14200
+2025-06-02,Auriculares,Tecnología,Mendoza,2,25000
+2025-10-24,Cuaderno,Papelería,Santa Fe,3,1200
+2025-09-01,Termo,Accesorios,Buenos Aires,3,14200
+2025-06-04,Auriculares,Tecnología,Santa Fe,4,25000
+2025-08-01,Termo,Accesorios,Santa Fe,5,14200
+2025-10-08,Lapicera,Papelería,Córdoba,5,600
+2025-04-20,Mouse,Tecnología,Mendoza,3,9800
+2025-11-11,Termo,Accesorios,Córdoba,5,14200
+2025-05-04,Lapicera,Papelería,Santa Fe,4,600
+2025-02-02,Mouse,Tecnología,Buenos Aires,4,9800
+2025-03-24,Mochila,Accesorios,Buenos Aires,4,18500
+2025-01-15,Lapicera,Papelería,Santa Fe,4,600
+2025-08-05,Mouse,Tecnología,Córdoba,2,9800
+2025-05-13,Mochila,Accesorios,Buenos Aires,1,18500
+2025-01-11,Cuaderno,Papelería,Córdoba,3,1200
+2025-07-28,Mochila,Accesorios,Córdoba,4,18500
+2025-03-13,Lapicera,Papelería,Córdoba,5,600
+2025-09-25,Mouse,Tecnología,Santa Fe,4,9800
+2025-03-04,Mochila,Accesorios,Santa Fe,5,18500
+2025-05-01,Termo,Accesorios,Buenos Aires,2,14200
+2025-05-21,Termo,Accesorios,Mendoza,3,14200
+2025-10-01,Mochila,Accesorios,Córdoba,3,18500
+2025-05-07,Mochila,Accesorios,Buenos Aires,3,18500
+2025-06-07,Cuaderno,Papelería,Córdoba,1,1200
+2025-05-03,Mochila,Accesorios,Mendoza,3,18500
+2025-12-17,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-07-21,Mochila,Accesorios,Santa Fe,1,18500
+2025-06-02,Lapicera,Papelería,Buenos Aires,4,600
+2025-11-26,Termo,Accesorios,Córdoba,3,14200
+2025-09-09,Termo,Accesorios,Mendoza,3,14200
+2025-02-21,Lapicera,Papelería,Santa Fe,5,600
+2025-10-08,Mouse,Tecnología,Santa Fe,4,9800
+2025-11-25,Mouse,Tecnología,Buenos Aires,4,9800
+2025-07-25,Lapicera,Papelería,Santa Fe,3,600
+2025-05-08,Auriculares,Tecnología,Buenos Aires,5,25000
+2025-06-13,Termo,Accesorios,Mendoza,2,14200
+2025-06-17,Mochila,Accesorios,Buenos Aires,1,18500
+2025-07-13,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-11-28,Auriculares,Tecnología,Buenos Aires,1,25000
+2025-12-26,Lapicera,Papelería,Córdoba,4,600
+2025-03-18,Cuaderno,Papelería,Santa Fe,2,1200
+2025-09-27,Termo,Accesorios,Mendoza,4,14200
+2025-04-08,Mochila,Accesorios,Santa Fe,4,18500
+2025-04-16,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-04-03,Termo,Accesorios,Buenos Aires,1,14200
+2025-11-13,Termo,Accesorios,Buenos Aires,3,14200
+2025-02-13,Cuaderno,Papelería,Mendoza,2,1200
+2025-07-23,Mouse,Tecnología,Buenos Aires,4,9800
+2025-05-12,Cuaderno,Papelería,Córdoba,5,1200
+2025-05-01,Termo,Accesorios,Santa Fe,5,14200
+2025-11-03,Mouse,Tecnología,Córdoba,1,9800
+2025-06-04,Termo,Accesorios,Santa Fe,2,14200
+2025-10-25,Lapicera,Papelería,Santa Fe,2,600
+2025-08-28,Lapicera,Papelería,Córdoba,3,600
+2025-05-14,Cuaderno,Papelería,Santa Fe,1,1200
+2025-05-24,Mouse,Tecnología,Santa Fe,4,9800
+2025-11-10,Mochila,Accesorios,Santa Fe,4,18500
+2025-09-09,Lapicera,Papelería,Mendoza,1,600
+2025-04-04,Cuaderno,Papelería,Mendoza,3,1200
+2025-03-01,Termo,Accesorios,Córdoba,4,14200
+2025-09-06,Termo,Accesorios,Mendoza,1,14200
+2025-03-05,Mochila,Accesorios,Córdoba,2,18500
+2025-03-28,Mouse,Tecnología,Santa Fe,5,9800
+2025-10-26,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-09-13,Mouse,Tecnología,,3,9800
+2025-12-15,Cuaderno,Papelería,Mendoza,3,1200
+2025-06-15,Lapicera,Papelería,Córdoba,1,600
+2025-09-03,Termo,Accesorios,Santa Fe,5,14200
+2025-01-23,Mouse,Tecnología,Mendoza,3,9800
+2025-10-19,Lapicera,Papelería,Buenos Aires,1,600
+2025-01-29,Mouse,Tecnología,Córdoba,5,9800
+2025-07-24,Mochila,Accesorios,Buenos Aires,2,18500
+2025-02-15,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-11-28,Mouse,Tecnología,Buenos Aires,1,9800
+2025-06-08,Mouse,Tecnología,Buenos Aires,3,9800
+2025-09-20,Lapicera,Papelería,Mendoza,4,600
+2025-10-16,Auriculares,Tecnología,Mendoza,1,25000
+2025-11-11,Lapicera,Papelería,Mendoza,4,600
+2025-08-26,Mouse,Tecnología,Buenos Aires,2,9800
+2025-11-28,Auriculares,Tecnología,Córdoba,3,25000
+2025-09-02,Mochila,Accesorios,Buenos Aires,2,18500
+2025-05-08,Auriculares,Tecnología,Mendoza,3,25000
+2025-01-24,Auriculares,Tecnología,Córdoba,5,25000
+2025-12-05,Mouse,Tecnología,Santa Fe,3,9800
+2025-09-15,Cuaderno,Papelería,Córdoba,4,1200
+2025-07-21,Cuaderno,Papelería,Córdoba,4,1200
+2025-10-28,Mouse,Tecnología,Mendoza,4,9800
+2025-04-06,Lapicera,Papelería,Buenos Aires,1,600
+2025-12-11,Cuaderno,Papelería,,5,1200
+2025-01-07,Lapicera,Papelería,Mendoza,4,600
+2025-11-05,Mouse,Tecnología,Mendoza,3,9800
+2025-07-04,Mouse,Tecnología,Mendoza,3,9800
+2025-04-08,Cuaderno,Papelería,Córdoba,2,1200
+2025-11-29,Lapicera,Papelería,Buenos Aires,4,600
+2025-10-03,Lapicera,Papelería,Córdoba,3,600
+2025-08-05,Cuaderno,Papelería,Córdoba,2,1200
+2025-08-16,Termo,Accesorios,Mendoza,1,14200
+2025-04-14,Mochila,Accesorios,Mendoza,1,18500
+2025-08-10,Termo,Accesorios,Mendoza,5,14200
+2025-05-29,Cuaderno,Papelería,Mendoza,4,1200
+2025-11-10,Mouse,Tecnología,Mendoza,2,9800
+2025-08-05,Auriculares,Tecnología,Santa Fe,5,25000
+2025-08-02,Termo,Accesorios,Córdoba,4,14200
+2025-08-18,Mouse,Tecnología,Mendoza,1,9800
+2025-08-29,Mochila,Accesorios,Mendoza,2,18500
+2025-12-17,Mochila,Accesorios,Mendoza,2,18500
+2025-07-19,Termo,Accesorios,Santa Fe,4,14200
+2025-11-15,Lapicera,Papelería,Santa Fe,1,600
+2025-04-13,Lapicera,Papelería,Mendoza,1,600
+2025-09-10,Mochila,Accesorios,Buenos Aires,2,18500
+2025-07-03,Mochila,Accesorios,Santa Fe,2,18500
+2025-09-15,Cuaderno,Papelería,Córdoba,3,1200
+2025-03-03,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-07-01,Cuaderno,Papelería,Santa Fe,2,1200
+2025-11-06,Mouse,Tecnología,Córdoba,1,9800
+2025-08-23,Cuaderno,Papelería,Córdoba,5,1200
+2025-02-22,Auriculares,Tecnología,Córdoba,5,25000
+2025-04-16,Mochila,Accesorios,Buenos Aires,3,18500
+2025-09-13,Mouse,Tecnología,Córdoba,2,9800
+2025-03-12,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-01-04,Lapicera,Papelería,Mendoza,3,600
+2025-05-17,Mochila,Accesorios,Mendoza,3,18500
+2025-09-29,Termo,Accesorios,Buenos Aires,2,14200
+2025-07-29,Termo,Accesorios,Santa Fe,1,14200
+2025-09-22,Cuaderno,Papelería,Córdoba,3,1200
+2025-03-26,Termo,Accesorios,Córdoba,4,14200
+2025-11-25,Lapicera,Papelería,Córdoba,5,600
+2025-12-15,Mouse,Tecnología,Santa Fe,-1,9800
+2025-05-24,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-10-06,Auriculares,Tecnología,Mendoza,3,25000
+2025-07-27,Lapicera,Papelería,Santa Fe,1,600
+2025-03-06,Auriculares,Tecnología,Santa Fe,2,25000
+2025-09-24,Mochila,Accesorios,,1,18500
+2025-10-31,Mochila,Accesorios,Buenos Aires,3,18500
+2025-02-26,Mouse,Tecnología,Córdoba,3,9800
+2025-03-05,Cuaderno,Papelería,Córdoba,4,1200
+2025-08-21,Mochila,Accesorios,Buenos Aires,5,18500
+2025-11-18,Mouse,Tecnología,Buenos Aires,3,9800
+2025-10-21,Mouse,Tecnología,Buenos Aires,4,9800
+2025-06-17,Auriculares,Tecnología,Buenos Aires,3,25000
+2025-08-06,Termo,Accesorios,Córdoba,1,14200
+2025-09-01,Lapicera,Papelería,Mendoza,1,600
+2025-10-29,Auriculares,Tecnología,Mendoza,3,25000
+2025-08-14,Mouse,Tecnología,Mendoza,4,9800
+2025-03-07,Termo,Accesorios,Mendoza,2,14200
+2025-09-28,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-10-14,Mochila,Accesorios,Córdoba,5,18500
+2025-07-09,Auriculares,Tecnología,Santa Fe,1,25000
+2025-06-06,Mochila,Accesorios,Santa Fe,3,18500
+2025-03-14,Auriculares,Tecnología,Mendoza,1,25000
+2025-05-26,Lapicera,Papelería,,4,600
+2025-02-04,Cuaderno,Papelería,Mendoza,4,1200
+2025-06-22,Termo,Accesorios,Mendoza,5,14200
+2025-11-22,Termo,Accesorios,Mendoza,4,14200
+2025-02-15,Auriculares,Tecnología,Mendoza,4,25000
+2025-10-04,Cuaderno,Papelería,Mendoza,3,1200
+2025-12-29,Cuaderno,Papelería,Santa Fe,5,1200
+2025-02-13,Lapicera,Papelería,Córdoba,5,600
+2025-09-15,Cuaderno,Papelería,Córdoba,-1,1200
+2025-04-16,Lapicera,Papelería,Mendoza,1,600
+2025-07-25,Auriculares,Tecnología,Córdoba,4,25000
+2025-08-12,Lapicera,Papelería,Mendoza,1,600
+2025-05-12,Cuaderno,Papelería,Córdoba,1,1200
+2025-04-04,Mochila,Accesorios,Córdoba,2,18500
+2025-03-28,Cuaderno,Papelería,,2,1200
+2025-07-19,Cuaderno,Papelería,Santa Fe,2,1200
+2025-07-12,Cuaderno,Papelería,Córdoba,2,1200
+2025-05-02,Termo,Accesorios,Mendoza,1,14200
+2025-10-11,Termo,Accesorios,,4,14200
+2025-01-10,Mochila,Accesorios,Córdoba,2,18500
+2025-03-06,Mochila,Accesorios,Mendoza,4,18500
+2025-04-15,Lapicera,Papelería,Santa Fe,5,600
+2025-10-03,Termo,Accesorios,,1,14200
+2025-11-14,Mochila,Accesorios,Buenos Aires,1,18500
+2025-05-20,Auriculares,Tecnología,Santa Fe,4,25000
+2025-04-19,Auriculares,Tecnología,Santa Fe,1,25000
+2025-02-05,Mochila,Accesorios,Córdoba,4,18500
+2025-10-12,Mochila,Accesorios,Mendoza,2,18500
+2025-06-12,Mouse,Tecnología,Santa Fe,3,9800
+2025-05-20,Lapicera,Papelería,Santa Fe,3,600
+2025-06-18,Cuaderno,Papelería,Buenos Aires,-1,1200
+2025-01-05,Mouse,Tecnología,Buenos Aires,4,9800
+2025-09-08,Termo,Accesorios,Córdoba,1,14200
+2025-12-10,Termo,Accesorios,Córdoba,3,14200
+2025-11-04,Mochila,Accesorios,Mendoza,2,18500
+2025-01-05,Cuaderno,Papelería,Mendoza,3,1200
+2025-04-24,Mouse,Tecnología,Córdoba,3,9800
+2025-04-09,Cuaderno,Papelería,Santa Fe,2,1200
+2025-07-05,Cuaderno,Papelería,Santa Fe,4,1200
+2025-04-18,Cuaderno,Papelería,Buenos Aires,4,1200
+2025-09-14,Termo,Accesorios,Buenos Aires,5,14200
+2025-12-11,Mouse,Tecnología,Buenos Aires,1,9800
+2025-03-07,Mochila,Accesorios,Buenos Aires,5,18500
+2025-12-14,Cuaderno,Papelería,Santa Fe,-1,1200
+2025-08-07,Mouse,Tecnología,Córdoba,3,9800
+2025-05-21,Cuaderno,Papelería,Mendoza,4,1200
+2025-04-25,Cuaderno,Papelería,Santa Fe,4,1200
+2025-07-20,Lapicera,Papelería,Santa Fe,1,600
+2025-04-26,Mouse,Tecnología,Mendoza,1,9800
+2025-06-18,Mochila,Accesorios,,1,18500
+2025-01-13,Auriculares,Tecnología,Santa Fe,3,25000
+2025-06-24,Cuaderno,Papelería,Santa Fe,5,1200
+2025-11-04,Auriculares,Tecnología,Mendoza,1,25000
+2025-02-13,Cuaderno,Papelería,Córdoba,4,1200
+2025-02-03,Lapicera,Papelería,Córdoba,4,600
+2025-08-10,Cuaderno,Papelería,Córdoba,1,1200
+2025-07-15,Termo,Accesorios,Córdoba,5,14200
+2025-11-03,Mouse,Tecnología,Córdoba,4,9800
+2025-11-14,Auriculares,Tecnología,Córdoba,3,25000
+2025-01-14,Termo,Accesorios,Santa Fe,5,14200
+2025-11-01,Mouse,Tecnología,Córdoba,5,9800
+2025-10-21,Lapicera,Papelería,Santa Fe,3,600
+2025-08-16,Lapicera,Papelería,Buenos Aires,2,600
+2025-06-09,Auriculares,Tecnología,Mendoza,5,25000
+2025-06-09,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-05-30,Mochila,Accesorios,Córdoba,5,18500
+2025-01-30,Lapicera,Papelería,Córdoba,4,600
+2025-11-24,Lapicera,Papelería,Córdoba,3,600
+2025-12-21,Termo,Accesorios,Santa Fe,5,14200
+2025-06-03,Termo,Accesorios,Santa Fe,2,14200
+2025-01-22,Termo,Accesorios,Buenos Aires,1,14200
+2025-08-27,Auriculares,Tecnología,Buenos Aires,2,25000
+2025-06-19,Mouse,Tecnología,Mendoza,2,9800
+2025-01-04,Mochila,Accesorios,Córdoba,1,18500
+2025-03-14,Mochila,Accesorios,Mendoza,2,18500
+2025-07-04,Cuaderno,Papelería,Córdoba,2,1200
+2025-05-15,Mouse,Tecnología,Buenos Aires,3,9800
+2025-04-11,Cuaderno,Papelería,Buenos Aires,3,1200
+2025-12-13,Lapicera,Papelería,Mendoza,1,600
+2025-08-22,Lapicera,Papelería,Santa Fe,3,600
+2025-11-16,Termo,Accesorios,Córdoba,1,14200
+2025-04-08,Lapicera,Papelería,Mendoza,3,600
+2025-11-22,Lapicera,Papelería,Córdoba,5,600
+2025-05-31,Lapicera,Papelería,Santa Fe,2,600
+2025-03-06,Auriculares,Tecnología,Mendoza,2,25000
+2025-12-06,Auriculares,Tecnología,Córdoba,2,25000
+2025-11-27,Auriculares,Tecnología,Santa Fe,4,25000
+2025-12-31,Mochila,Accesorios,Mendoza,4,18500
+2025-11-23,Auriculares,Tecnología,Córdoba,2,25000
+2025-05-01,Termo,Accesorios,Buenos Aires,3,14200
+2025-03-22,Mochila,Accesorios,Santa Fe,5,18500
+2025-06-01,Termo,Accesorios,Santa Fe,2,14200
+2025-11-15,Mochila,Accesorios,Mendoza,4,18500
+2025-09-12,Mochila,Accesorios,,4,18500
+2025-05-16,Mouse,Tecnología,Córdoba,3,9800
+2025-09-14,Auriculares,Tecnología,Córdoba,3,25000
+2025-02-06,Mochila,Accesorios,Córdoba,5,18500
+2025-06-18,Mochila,Accesorios,Santa Fe,3,18500
+2025-03-12,Mouse,Tecnología,Santa Fe,1,9800
+2025-06-27,Termo,Accesorios,Mendoza,-1,14200
+2025-12-01,Auriculares,Tecnología,Buenos Aires,4,25000
+2025-04-18,Termo,Accesorios,Buenos Aires,5,14200
+2025-08-28,Mouse,Tecnología,Mendoza,3,9800
+2025-04-07,Termo,Accesorios,Mendoza,2,14200
+2025-01-16,Mochila,Accesorios,Buenos Aires,5,18500
+2025-01-05,Termo,Accesorios,Santa Fe,3,14200
+2025-07-26,Mouse,Tecnología,Santa Fe,3,9800
+2025-01-17,Lapicera,Papelería,Buenos Aires,3,600
+2025-11-08,Auriculares,Tecnología,Mendoza,4,25000
+2025-10-01,Termo,Accesorios,Buenos Aires,4,14200
+2025-08-20,Mouse,Tecnología,Santa Fe,1,9800
+2025-04-01,Cuaderno,Papelería,Mendoza,1,1200
+2025-07-17,Mochila,Accesorios,Buenos Aires,2,18500
+2025-08-21,Cuaderno,Papelería,,5,1200
+2025-07-30,Termo,Accesorios,Buenos Aires,1,14200
+2025-02-05,Termo,Accesorios,Buenos Aires,2,14200
+2025-12-30,Mouse,Tecnología,Mendoza,2,9800
+2025-10-28,Lapicera,Papelería,Mendoza,3,600
+2025-08-17,Cuaderno,Papelería,Mendoza,5,1200
+2025-10-19,Termo,Accesorios,Mendoza,4,14200
+2025-05-28,Mouse,Tecnología,Mendoza,3,9800
+2025-06-02,Termo,Accesorios,Buenos Aires,4,14200
+2025-08-10,Termo,Accesorios,Mendoza,2,14200
+2025-12-24,Cuaderno,Papelería,Buenos Aires,2,1200
+2025-05-30,Mouse,Tecnología,Córdoba,2,9800
+2025-10-11,Cuaderno,Papelería,Santa Fe,1,1200
+2025-06-16,Termo,Accesorios,Mendoza,2,14200
+2025-08-25,Cuaderno,Papelería,Córdoba,4,1200
+2025-04-10,Termo,Accesorios,Córdoba,1,14200
+2025-03-11,Mochila,Accesorios,Mendoza,4,18500
+2025-12-03,Lapicera,Papelería,Mendoza,2,600
