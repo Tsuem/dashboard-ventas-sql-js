@@ -120,5 +120,5 @@ window.DATA = {
    "porcentaje": 23.9
   }
  ],
- "generado": "21/12/2026 20:48"
+ "generado": "28/12/2026 21:58"
 };
